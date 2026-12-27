@@ -2,7 +2,7 @@
 id: TASK-025
 type: task
 title: Gate interactive map customization to registered users, wire Tier 1 preview & remove public exporters
-status: planned
+status: done
 story: STORY-011
 epic: EPIC-006
 domain: map-studio
@@ -28,13 +28,13 @@ date: 2026-12-24
 5. Verify `npm run build` (`tsc --noEmit && vite build`) succeeds and bundle output contains zero fabrication exporter code or direct DEM/Overpass URLs.
 
 ## Acceptance Criteria (ACs)
-- [ ] `AC-1`: Unauthenticated visitors see the storefront and static/curated gallery previews; interactive map customization controls prompt sign-in / registration (bilingual `SR`/`EN`).
-- [ ] `AC-2`: Register/Login/Logout UI flows authenticate against `be` `/api/v1/auth/*` and unlock interactive map customization immediately upon sign-in.
-- [ ] `AC-3`: Authenticated 3D preview requests geometry from `be` `POST /api/v1/maps/preview` and renders the Tier 1 open-shell mesh inside the solid wood frame; browser makes zero direct calls to Overpass, OSM API 0.6 `/map`, or AWS Terrarium DEM tiles.
-- [ ] `AC-4`: All fabrication exporters (`stlExporter.ts`, `heightmapExporter.ts`, `svgExporter.ts`, workshop cut-list `.JSON` downloads) and their UI buttons are completely removed from the public `fe` bundle (`npm run build` output contains zero STL/heightmap/SVG export logic).
-- [ ] `AC-5`: `npm run build` (`tsc --noEmit && vite build`) passes cleanly and bilingual `SR`/`EN` UI works on desktop and mobile.
+- [x] `AC-1`: Unauthenticated visitors see the storefront and static/curated gallery previews; interactive map customization controls prompt sign-in / registration (bilingual `SR`/`EN`).
+- [x] `AC-2`: Register/Login/Logout UI flows authenticate against `be` `/api/v1/auth/*` and unlock interactive map customization immediately upon sign-in.
+- [x] `AC-3`: Authenticated 3D preview requests geometry from `be` `POST /api/v1/maps/preview` and renders the Tier 1 open-shell mesh inside the solid wood frame; browser makes zero direct calls to Overpass, OSM API 0.6 `/map`, or AWS Terrarium DEM tiles.
+- [x] `AC-4`: All fabrication exporters (`stlExporter.ts`, `heightmapExporter.ts`, `svgExporter.ts`, workshop cut-list `.JSON` downloads) and their UI buttons are completely removed from the public `fe` bundle (`npm run build` output contains zero STL/heightmap/SVG export logic).
+- [x] `AC-5`: `npm run build` (`tsc --noEmit && vite build`) passes cleanly and bilingual `SR`/`EN` UI works on desktop and mobile.
 
 ## Verification Steps
-- [ ] All ACs above verified
-- [ ] Automated build / typecheck passes
-- [ ] PR opened into `dev` and linked in `GOV-005-gate.md`
+- [x] All ACs above verified
+- [x] Automated build / typecheck passes
+- [x] PR merged into `dev` (`zhmy-workshop/fe` PR #5 `3d6f978`) and linked in `GOV-005-gate.md`

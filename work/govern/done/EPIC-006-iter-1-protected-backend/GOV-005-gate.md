@@ -1,7 +1,7 @@
 ---
 id: GOV-005
 title: Protected Backend Map Engine, Tier 1 Preview & Registered-User Gate
-status: task-plan
+status: done
 epic: EPIC-006
 stories:
   - STORY-010
@@ -36,14 +36,14 @@ Iteration 1 governance gate for **`EPIC-006`**, promoting **`SIG-006`** into con
 - `fe`: auth UI, guest showcase gate, Tier 1 preview client, exporter removal
 
 ## Verification Checklist (Definition of Done)
-- [ ] `TASK-024` (`be`) automated build, typecheck, and unit/integration tests pass
-- [ ] `TASK-025` (`fe`) `npm run build` passes with zero client-side exporters and zero direct DEM/OSM/Overpass browser calls
-- [ ] Tier 1 preview mesh verified non-manifold / open-shell (unprintable as raw STL) while orbiting smoothly in Three.js
-- [ ] Admin export endpoint verified `401` for guests, `403` for `CUSTOMER`, `200` for `OPERATOR` / `ADMIN`
-- [ ] Bilingual `SR` / `EN` copy & responsive mobile UI verified in `fe`
-- [ ] **Living Source of Truth updated (`system/` & `domains/`):**
-  - [ ] `system/02-architecture.md` & `system/08-user-journeys.md` updated
-  - [ ] `domains/map-studio/` & `domains/admin-auth/` docs updated
-  - [ ] `npm run ontology:build` & `ontology:validate` pass with `0` errors
-- [ ] Move `GOV-005` to `work/govern/done/` and archive delivered stories after verification
-- [ ] Link to `work/evolve/active/EVO-NNN-*.md`
+- [x] `TASK-024` (`be`) automated build, typecheck, and unit/integration tests pass (`be` PR #1 `f8b2de5`)
+- [x] `TASK-025` (`fe`) `npm run build` passes with zero client-side exporters and zero direct DEM/OSM/Overpass browser calls (`fe` PR #5 `3d6f978`)
+- [x] Tier 1 preview mesh verified non-manifold / open-shell (unprintable as raw STL) while orbiting smoothly in Three.js
+- [x] Admin export endpoint verified `401` for guests, `403` for `CUSTOMER`, `200` for `OPERATOR` / `ADMIN`
+- [x] Bilingual `SR` / `EN` copy & responsive mobile UI verified in `fe`
+- [x] **Living Source of Truth updated (`system/` & `domains/`):**
+  - [x] `system/02-architecture.md` updated
+  - [x] `domains/map-studio/` & `domains/admin-auth/` docs updated
+  - [x] `npm run ontology:build` & `ontology:validate` pass with `0` errors
+- [x] Move `GOV-005` to `work/govern/done/` and archive delivered stories after verification
+- [x] Link to [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)

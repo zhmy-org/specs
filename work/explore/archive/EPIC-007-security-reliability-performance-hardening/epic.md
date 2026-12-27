@@ -2,7 +2,7 @@
 id: EPIC-007
 type: epic
 title: Security, Reliability & Performance Hardening (Track 1)
-status: ready
+status: done
 signals:
   - SIG-028
   - SIG-030
@@ -47,8 +47,8 @@ Harden **žmi_radionica** across both **`be`** and **`fe`** by eliminating repro
 
 | Iteration | Demo / Review Goal | Stories | Status | Depends On |
 |---|---|---|---|---|
-| **Iteration 1** | Complete `be` security/reliability/perf hardening + `fe` decoder guard, search proxy, and on-demand 3D rendering | `STORY-012`, `STORY-013` | `ready` | `EPIC-006` |
+| **Iteration 1** | Complete `be` security/reliability/perf hardening + `fe` decoder guard, search proxy, and on-demand 3D rendering | `STORY-012`, `STORY-013` | `done` | `EPIC-006` |
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-006`](../../../govern/active/EPIC-007-iter-1-hardening/GOV-006-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-006`](../../../govern/done/EPIC-007-iter-1-hardening/GOV-006-gate.md)
+- Evolve: [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)

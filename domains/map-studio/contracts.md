@@ -1,13 +1,13 @@
 # Domain Contracts — Framed 3D & CNC Map Studio (`map-studio`)
 
-> **Status:** **Stable (v1)** — Baseline captured from `fe/src/engine/`
-> **Last Updated:** 2026-12-16
+> **Status:** **Live (v1.5)** — Fabrication exports & Tier 1 preview served by `be`
+> **Last Updated:** 2026-12-27
 
 ---
 
-## 1. Workshop Job Sheet JSON Contract (`specExporter.ts`)
+## 1. Workshop Job Sheet JSON Contract (`be/src/map-engine/specExporter.ts`)
 
-This JSON payload is exported directly by `fe` today and will serve as the canonical **input job spec** passed from `be` → Object Storage → `job-prep-service`.
+Generated server-side via `POST /api/v1/admin/maps/export` (`OPERATOR` / `ADMIN` only) and used as the canonical **input job spec** passed from `be` → Object Storage → `job-prep-service`.
 
 ```json
 {
@@ -65,4 +65,14 @@ This JSON payload is exported directly by `fe` today and will serve as the canon
 |---|---|---|
 | **Binary `.STL`** | Standard 80-byte header + 4-byte uint32 triangle count `N` + `N × 50` bytes. Total size strictly `84 + N * 50` bytes. Units = millimeters, Z-up, manifold closed solid. | Bambu Studio, PrusaSlicer, Cura, Vectric Aspire, Fusion 360 |
 | **16-bit `.PNG` Heightmap** | Valid PNG signature, `IHDR` with `bitDepth = 16`, `colorType = 0` (grayscale), normalized 0–65535 elevation levels. | Vectric Aspire, VCarve, Fusion 360, CNC relief CAM |
-| **Layered `.SVG`** | Explicit physical millimeter `width="<innerWidthMm>mm"` and `height="<innerHeightMm>mm"` with matching `viewBox`. Terrain: marching-squares contour layers. City: separated `<g>` layers (`water`, `parks`, `roads`, `buildings`). | LightBurn, Vectric, 2.5D CNC / Laser |
+| **Layered `.SVG`** | Explicit physical millimeter `width="<innerWidthMm>mm"` and `height="<innerHeightMm>mm"` with matching `viewBox`. Terrain: marching-squares contour layers. City: separated `<g>` layers (`water`, `water-cutout`, `parks`, `roads`, `buildings`). | LightBurn, Vectric, 2.5D CNC / Laser |
+
+---
+
+## 3. Protected Map Studio REST Endpoints (`be`)
+
+| Method | Path | Description | Auth / Guards |
+|---|---|---|---|
+| `POST` | `/api/v1/maps/preview` | Returns compressed (gzip/brotli) **Tier 1** open-shell preview mesh (`tier: 1`, `openShell: true`, `unitBounds` in `[-0.5, +0.5]`, `minZ > 0`, base64 Float32 layers + vertex colors + `hasWaterCutout`, `estimatedPriceRsd`, `stats`) | Authenticated (`CUSTOMER` / `OPERATOR` / `ADMIN`), per-user rate limit, bbox cap (`<= 3°` / `<= 250 km`), cached |
+| `GET` | `/api/v1/maps/search?q=...` | Proxies Nominatim place search with compliant `User-Agent` and TTL cache (`{ results, cached }`) | Public, rate-limited, query length `>= 2` |
+| `POST` | `/api/v1/admin/maps/export` | Returns full-resolution watertight binary `.STL`, 16-bit grayscale `.PNG`, layered `.SVG`, or Job Sheet `.JSON` (`format` field) | `OPERATOR` / `ADMIN` only (`401` guest, `403` `CUSTOMER`), bbox cap |

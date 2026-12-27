@@ -2,7 +2,7 @@
 id: EPIC-006
 type: epic
 title: Protected Backend Map Engine, Tier 1 Preview & Registered-User Customization
-status: ready
+status: done
 signals:
   - SIG-006
 domains:
@@ -42,7 +42,7 @@ Protect **žmi_radionica**'s proprietary map generation and fabrication pipeline
 
 | Iteration | Demo / Review Goal | Stories | Status | Depends On |
 |---|---|---|---|---|
-| **Iteration 1** | `be` bootstrap (Node/TS/Fastify/Prisma), unified auth + RBAC, server-side map engine, Tier 1 open-shell preview API, admin-only export API, `fe` registered-user gate & exporter removal | `STORY-010`, `STORY-011` | `ready` | `ADR-003` |
+| **Iteration 1** | `be` bootstrap (Node/TS/Fastify/Prisma), unified auth + RBAC, server-side map engine, Tier 1 open-shell preview API, admin-only export API, `fe` registered-user gate & exporter removal | `STORY-010`, `STORY-011` | `done` | `ADR-003` |
 | **Iteration 2** | *Admin Portal UI & Order Persistence (`SIG-008`, `EPIC-003` alignment) + Simplified Shopper UI (`SIG-009`)* | `TBD` | `draft` | Iteration 1 review |
 | **Iteration 3** | *Meshy.ai Image-to-3D Figurine Try-Out API & Per-Account Quotas (`SIG-010`)* | `TBD` | `draft` | Iteration 2 review |
 
@@ -61,5 +61,5 @@ Protect **žmi_radionica**'s proprietary map generation and fabrication pipeline
 
 ## Linked Governance & Outcomes
 - ADR: [`ADR-003`](../../../../system/07-adr/ADR-003-node-ts-backend-tier1-preview-and-account-gated-customization.md)
-- Govern: [`GOV-005`](../../../govern/active/EPIC-006-iter-1-protected-backend/GOV-005-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-005`](../../../govern/done/EPIC-006-iter-1-protected-backend/GOV-005-gate.md)
+- Evolve: [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)

@@ -2,7 +2,7 @@
 id: TASK-024
 type: task
 title: Bootstrap Node.js/TS Fastify be repo with unified auth, map engine & Tier 1 preview API
-status: planned
+status: done
 story: STORY-010
 epic: EPIC-006
 domain: map-studio
@@ -33,14 +33,14 @@ date: 2026-12-24
 7. Add automated unit & integration tests covering auth/RBAC, rate limiting, Tier 1 open-shell invariants, and admin export authorization.
 
 ## Acceptance Criteria (ACs)
-- [ ] `AC-1`: `be` repo initialized with Node 22 + TypeScript + Fastify + Prisma (PostgreSQL) + CI workflow (`typecheck`, `test`, `build`) and `/health` endpoint.
-- [ ] `AC-2`: Unified `User` + `Session` schema with Argon2id password hashing, `HttpOnly`/`SameSite=Lax` auth cookies, rate-limited `/api/v1/auth/{register,login,logout,me}`, and RBAC middleware (`CUSTOMER`, `OPERATOR`, `ADMIN`).
-- [ ] `AC-3`: Existing TS geo & mesh engine (`elevation`, `overpass` with multipolygon water holes, `meshBuilder`, `stlExporter`, `heightmapExporter`, `svgExporter`, `specExporter`) ported into `be` with server-side DEM/OSM caching and upstream error fallbacks.
-- [ ] `AC-4`: `POST /api/v1/maps/preview` requires an authenticated session (`401` for guests), enforces per-user rate limits, and returns a **Tier 1** decimated open-shell mesh (no bottom cap/side walls, normalized unit coordinates, vertex colors + water cutout mask) suitable for Three.js preview but unprintable as a watertight STL.
-- [ ] `AC-5`: `POST /api/v1/admin/maps/export` requires `ADMIN` or `OPERATOR` role (`403` for `CUSTOMER`, `401` for guests) and returns full-resolution watertight `.STL`, 16-bit `.PNG`, `.SVG`, or `.JSON`.
-- [ ] `AC-6`: Automated unit/integration tests cover auth/RBAC, rate limiting, Tier 1 preview non-manifold properties, and admin export authorization.
+- [x] `AC-1`: `be` repo initialized with Node 22 + TypeScript + Fastify + Prisma (PostgreSQL) + CI workflow (`typecheck`, `test`, `build`) and `/health` endpoint.
+- [x] `AC-2`: Unified `User` + `Session` schema with Argon2id password hashing, `HttpOnly`/`SameSite=Lax` auth cookies, rate-limited `/api/v1/auth/{register,login,logout,me}`, and RBAC middleware (`CUSTOMER`, `OPERATOR`, `ADMIN`).
+- [x] `AC-3`: Existing TS geo & mesh engine (`elevation`, `overpass` with multipolygon water holes, `meshBuilder`, `stlExporter`, `heightmapExporter`, `svgExporter`, `specExporter`) ported into `be` with server-side DEM/OSM caching and upstream error fallbacks.
+- [x] `AC-4`: `POST /api/v1/maps/preview` requires an authenticated session (`401` for guests), enforces per-user rate limits, and returns a **Tier 1** decimated open-shell mesh (no bottom cap/side walls, normalized unit coordinates, vertex colors + water cutout mask) suitable for Three.js preview but unprintable as a watertight STL.
+- [x] `AC-5`: `POST /api/v1/admin/maps/export` requires `ADMIN` or `OPERATOR` role (`403` for `CUSTOMER`, `401` for guests) and returns full-resolution watertight `.STL`, 16-bit `.PNG`, `.SVG`, or `.JSON`.
+- [x] `AC-6`: Automated unit/integration tests cover auth/RBAC, rate limiting, Tier 1 preview non-manifold properties, and admin export authorization.
 
 ## Verification Steps
-- [ ] All ACs above verified
-- [ ] Automated build / typecheck / unit tests pass
-- [ ] PR opened into `dev` and linked in `GOV-005-gate.md`
+- [x] All ACs above verified
+- [x] Automated build / typecheck / unit tests pass
+- [x] PR merged into `dev` (`zhmy-workshop/be` PR #1 `f8b2de5`) and linked in `GOV-005-gate.md`

@@ -9,9 +9,9 @@ contracts:
     certification: certified
     doc: domains/map-studio/contracts.md
     producers:
-      - Repo:fe
-    consumers:
       - Repo:be
+    consumers:
+      - Repo:fe
       - Repo:job-prep-service
     governs_entity: Entity:JobSpec
 
@@ -23,7 +23,7 @@ contracts:
     certification: certified
     doc: domains/map-studio/contracts.md
     producers:
-      - Repo:fe
+      - Repo:be
       - Repo:job-prep-service
     consumers:
       - Repo:fe
@@ -36,7 +36,7 @@ contracts:
     certification: certified
     doc: domains/map-studio/contracts.md
     producers:
-      - Repo:fe
+      - Repo:be
       - Repo:job-prep-service
     consumers:
       - Repo:fe
@@ -49,10 +49,23 @@ contracts:
     certification: certified
     doc: domains/map-studio/contracts.md
     producers:
-      - Repo:fe
+      - Repo:be
       - Repo:job-prep-service
     consumers:
       - Repo:fe
+
+  - id: Contract:Tier1PreviewAPI
+    name: Tier 1 Open-Shell Map Preview & Place Search REST API
+    kind: rest-openapi
+    domain: Domain:map-studio
+    status: live
+    certification: certified
+    doc: domains/map-studio/contracts.md
+    producers:
+      - Repo:be
+    consumers:
+      - Repo:fe
+    governs_entity: Entity:CityData
 
   - id: Contract:StorefrontCatalogAPI
     name: Public Catalog & Cart Quote REST API
@@ -71,8 +84,8 @@ contracts:
     name: Admin Session & RBAC Auth REST API
     kind: rest-openapi
     domain: Domain:admin-auth
-    status: planned
-    certification: draft
+    status: live
+    certification: certified
     doc: domains/admin-auth/contracts.md
     producers:
       - Repo:be

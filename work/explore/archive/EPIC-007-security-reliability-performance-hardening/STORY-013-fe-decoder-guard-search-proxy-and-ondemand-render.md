@@ -2,7 +2,7 @@
 id: STORY-013
 type: story
 title: Frontend decoder guard, backend place search proxy & on-demand 3D rendering
-status: ready
+status: done
 signals:
   - SIG-028
   - SIG-030
@@ -37,8 +37,8 @@ date: 2026-12-25
 4. `npm run build` passes cleanly and bundle hygiene scan reports 0 matches for `nominatim.openstreetmap.org`, Overpass, DEM, or exporters.
 
 ## Task Plan (Handed off to Govern)
-- [ ] `TASK-027` (`fe`): [`TASK-027-fe-hardening.md`](../../../govern/active/EPIC-007-iter-1-hardening/TASK-027-fe-hardening.md)
+- [x] `TASK-027` (`fe`): [`TASK-027-fe-hardening.md`](../../../govern/done/EPIC-007-iter-1-hardening/TASK-027-fe-hardening.md)
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-006`](../../../govern/active/EPIC-007-iter-1-hardening/GOV-006-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-006`](../../../govern/done/EPIC-007-iter-1-hardening/GOV-006-gate.md)
+- Evolve: [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)
