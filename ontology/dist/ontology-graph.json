@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
   "ontology_name": "zhmy-workshop-unity-spec-ontology",
-  "generated_at": "2026-12-27T06:39:58.373Z",
+  "generated_at": "2026-12-27T06:59:14.204Z",
   "health": {
     "valid": true,
     "error_count": 0,
     "warning_count": 0,
-    "total_nodes": 185,
-    "total_edges": 343,
+    "total_nodes": 190,
+    "total_edges": 373,
     "counts_by_tier": {
       "modeled": 136,
       "learned": 45,
-      "delta": 4
+      "delta": 9
     },
     "counts_by_type": {
       "Domain": 5,
@@ -26,14 +26,16 @@
       "UserJourney": 7,
       "Signal": 42,
       "Evolve": 3,
-      "Epic": 4
+      "Epic": 5,
+      "Story": 2,
+      "Task": 2
     },
     "metrics": {
       "functional_req_coverage_pct": 71,
       "live_req_coverage_pct": 71,
       "journey_e2e_coverage_pct": 100,
       "contract_lineage_pct": 100,
-      "open_learned_signals": 27
+      "open_learned_signals": 25
     },
     "unverified_requirements": [
       {
@@ -111,24 +113,6 @@
     ],
     "uncovered_journeys": [],
     "signal_hotspots": {
-      "Domain:map-studio": [
-        "SIG-007: Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest",
-        "SIG-016: Add address field to color a specific house/building on the map",
-        "SIG-017: Add button to manually select a building/object when address is not found",
-        "SIG-018: Sports pitches from OpenStreetMap are not shown on the city map",
-        "SIG-019: Large public parking lots with lanes are not shown on the city map",
-        "SIG-020: Separate relief height and city objects height into distinct options",
-        "SIG-023: Remove DEM+OSM words from the 3D map model view",
-        "SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation)",
-        "SIG-025: Movement hint (right click for rotation) should not cover the 3D model",
-        "SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option",
-        "SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend",
-        "SIG-042: Upgrade map feature provider from live Overpass to Overture Maps and self-hosted PMTiles"
-      ],
-      "Domain:admin-auth": [
-        "SIG-008: Build Admin UI for workshop orders, fabrication files, and job monitoring",
-        "SIG-041: Add forgot-password and email reset-password flow for registered users"
-      ],
       "Domain:web-shop": [
         "SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers",
         "SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service",
@@ -145,8 +129,24 @@
         "SIG-013: Show user order list with status and option to pay again if declined",
         "SIG-022: Show snapshot of the 3D model in order details"
       ],
+      "Domain:map-studio": [
+        "SIG-016: Add address field to color a specific house/building on the map",
+        "SIG-017: Add button to manually select a building/object when address is not found",
+        "SIG-018: Sports pitches from OpenStreetMap are not shown on the city map",
+        "SIG-019: Large public parking lots with lanes are not shown on the city map",
+        "SIG-020: Separate relief height and city objects height into distinct options",
+        "SIG-023: Remove DEM+OSM words from the 3D map model view",
+        "SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation)",
+        "SIG-025: Movement hint (right click for rotation) should not cover the 3D model",
+        "SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option",
+        "SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend",
+        "SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles"
+      ],
       "Domain:job-prep-and-fabrication": [
         "SIG-027: Align inner frame dimensions with Bambu Lab 25x25 cm printing plate"
+      ],
+      "Domain:admin-auth": [
+        "SIG-041: Add forgot-password and email reset-password flow for registered users"
       ]
     },
     "insights": [
@@ -154,16 +154,6 @@
         "severity": "info",
         "category": "requirement-coverage",
         "message": "12 of 41 functional requirements do not yet have a dedicated TC-* test case: REQ-AUTH-002, REQ-FAB-007, REQ-MAP-001, REQ-MAP-005, REQ-MAP-010, REQ-MAP-011, REQ-MAP-012, REQ-ORD-004, REQ-ORD-006, REQ-SHOP-001, REQ-SHOP-002, REQ-SHOP-006"
-      },
-      {
-        "severity": "actionable",
-        "category": "learned-knowledge-hotspot",
-        "message": "Domain:map-studio has 12 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-007: Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest | SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-018: Sports pitches from OpenStreetMap are not shown on the city map | SIG-019: Large public parking lots with lanes are not shown on the city map | SIG-020: Separate relief height and city objects height into distinct options | SIG-023: Remove DEM+OSM words from the 3D map model view | SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation) | SIG-025: Movement hint (right click for rotation) should not cover the 3D model | SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend | SIG-042: Upgrade map feature provider from live Overpass to Overture Maps and self-hosted PMTiles)"
-      },
-      {
-        "severity": "actionable",
-        "category": "learned-knowledge-hotspot",
-        "message": "Domain:admin-auth has 2 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-008: Build Admin UI for workshop orders, fabrication files, and job monitoring | SIG-041: Add forgot-password and email reset-password flow for registered users)"
       },
       {
         "severity": "actionable",
@@ -178,7 +168,17 @@
       {
         "severity": "actionable",
         "category": "learned-knowledge-hotspot",
+        "message": "Domain:map-studio has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-018: Sports pitches from OpenStreetMap are not shown on the city map | SIG-019: Large public parking lots with lanes are not shown on the city map | SIG-020: Separate relief height and city objects height into distinct options | SIG-023: Remove DEM+OSM words from the 3D map model view | SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation) | SIG-025: Movement hint (right click for rotation) should not cover the 3D model | SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend | SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles)"
+      },
+      {
+        "severity": "actionable",
+        "category": "learned-knowledge-hotspot",
         "message": "Domain:job-prep-and-fabrication has 1 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-027: Align inner frame dimensions with Bambu Lab 25x25 cm printing plate)"
+      },
+      {
+        "severity": "actionable",
+        "category": "learned-knowledge-hotspot",
+        "message": "Domain:admin-auth has 1 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-041: Add forgot-password and email reset-password flow for registered users)"
       }
     ]
   },
@@ -1955,30 +1955,6 @@
       "source": "system/08-user-journeys.md"
     },
     {
-      "id": "Signal:SIG-007",
-      "code": "SIG-007",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest",
-      "signal_type": "idea",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@zhy1co",
-      "source": "work/signals/active/SIG-007-custom-poi-icon-marker.md"
-    },
-    {
-      "id": "Signal:SIG-008",
-      "code": "SIG-008",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Build Admin UI for workshop orders, fabrication files, and job monitoring",
-      "signal_type": "idea",
-      "status": "enriched",
-      "domain": "Domain:admin-auth",
-      "reported_by": "@zhy1co",
-      "source": "work/signals/active/SIG-008-build-admin-ui.md"
-    },
-    {
       "id": "Signal:SIG-009",
       "code": "SIG-009",
       "type": "Signal",
@@ -2271,7 +2247,7 @@
       "code": "SIG-042",
       "type": "Signal",
       "knowledge_tier": "learned",
-      "name": "Upgrade map feature provider from live Overpass to Overture Maps and self-hosted PMTiles",
+      "name": "Replace live Overpass map provider with Overture Maps and self-hosted PMTiles",
       "signal_type": "idea",
       "status": "enriched",
       "domain": "Domain:map-studio",
@@ -2349,6 +2325,30 @@
       "domain": "Domain:map-studio",
       "reported_by": "@zhy1co",
       "source": "work/signals/done/SIG-006-protect-fabrication-logic-and-stl-exports.md"
+    },
+    {
+      "id": "Signal:SIG-007",
+      "code": "SIG-007",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-007-custom-poi-icon-marker.md"
+    },
+    {
+      "id": "Signal:SIG-008",
+      "code": "SIG-008",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Build Admin UI for workshop orders, fabrication files, and job monitoring",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:admin-auth",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-008-build-admin-ui.md"
     },
     {
       "id": "Signal:SIG-028",
@@ -2523,6 +2523,53 @@
       "name": "Remote Job Preparation Service & Printer/CNC Pipeline",
       "status": "draft",
       "source": "work/explore/active/EPIC-004-remote-job-prep-and-cnc-printer-pipeline/epic.md"
+    },
+    {
+      "id": "Epic:EPIC-008",
+      "code": "EPIC-008",
+      "type": "Epic",
+      "knowledge_tier": "delta",
+      "name": "Custom POI Icon Markers & Protected Admin Portal",
+      "status": "ready",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "id": "Story:STORY-014",
+      "code": "STORY-014",
+      "type": "Story",
+      "knowledge_tier": "delta",
+      "name": "Custom predefined 3D-printable POI icon markers",
+      "status": "ready",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "id": "Story:STORY-015",
+      "code": "STORY-015",
+      "type": "Story",
+      "knowledge_tier": "delta",
+      "name": "Order persistence, Admin Portal UI & 1-click fabrication exports",
+      "status": "ready",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "id": "Task:TASK-028",
+      "code": "TASK-028",
+      "type": "Task",
+      "knowledge_tier": "delta",
+      "name": "Add POI icon marker geometry/exports and order persistence + admin REST API in be",
+      "state": "implementing",
+      "repo": "Repo:be",
+      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md"
+    },
+    {
+      "id": "Task:TASK-029",
+      "code": "TASK-029",
+      "type": "Task",
+      "knowledge_tier": "delta",
+      "name": "Add POI icon marker placement/preview, order checkout & protected Admin Portal UI in fe",
+      "state": "implementing",
+      "repo": "Repo:fe",
+      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md"
     }
   ],
   "edges": [
@@ -4255,18 +4302,6 @@
       "source": "system/08-user-journeys.md"
     },
     {
-      "from": "Signal:SIG-007",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-007-custom-poi-icon-marker.md"
-    },
-    {
-      "from": "Signal:SIG-008",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:admin-auth",
-      "source": "work/signals/active/SIG-008-build-admin-ui.md"
-    },
-    {
       "from": "Signal:SIG-009",
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:web-shop",
@@ -4453,6 +4488,18 @@
       "source": "work/signals/done/SIG-006-protect-fabrication-logic-and-stl-exports.md"
     },
     {
+      "from": "Signal:SIG-007",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-007-custom-poi-icon-marker.md"
+    },
+    {
+      "from": "Signal:SIG-008",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/signals/done/SIG-008-build-admin-ui.md"
+    },
+    {
       "from": "Signal:SIG-028",
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:map-studio",
@@ -4583,6 +4630,186 @@
       "type": "TARGETS_REPO",
       "to": "Repo:deploy",
       "source": "work/explore/active/EPIC-004-remote-job-prep-and-cnc-printer-pipeline/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-007",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-008",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:order-management",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "TARGETS_REPO",
+      "to": "Repo:fe",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-001",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-002",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-003",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-004",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-008",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-005",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
+    },
+    {
+      "from": "Story:STORY-014",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-007",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "from": "Story:STORY-014",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "from": "Story:STORY-014",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "from": "Story:STORY-014",
+      "type": "TARGETS_REPO",
+      "to": "Repo:fe",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "from": "Story:STORY-014",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-001",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "from": "Story:STORY-014",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-002",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-008",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:order-management",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "TARGETS_REPO",
+      "to": "Repo:fe",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-002",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-003",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-004",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Story:STORY-015",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-005",
+      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
+    },
+    {
+      "from": "Task:TASK-028",
+      "type": "EXECUTED_IN_REPO",
+      "to": "Repo:be",
+      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md"
+    },
+    {
+      "from": "Task:TASK-029",
+      "type": "EXECUTED_IN_REPO",
+      "to": "Repo:fe",
+      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md"
     }
   ]
 }
