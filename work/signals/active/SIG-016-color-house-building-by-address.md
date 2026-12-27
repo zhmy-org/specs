@@ -7,7 +7,8 @@ domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
 date: 2026-12-25
-promoted_to: []
+promoted_to:
+  - EPIC-010
 ---
 
 # SIG-016: Add address field to color a specific house/building on the map
@@ -23,4 +24,4 @@ From hands-on app feedback (`fe`): Add an input field for a house/building addre
   - `fe/src/types/map.ts` and `fe/src/components/MapSelector.tsx` currently have no house/building address highlight field or accent color picker.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 2 — `STORY-020`)

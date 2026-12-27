@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
   "ontology_name": "zhmy-workshop-unity-spec-ontology",
-  "generated_at": "2026-12-27T12:00:07.712Z",
+  "generated_at": "2026-12-27T16:30:18.338Z",
   "health": {
     "valid": true,
     "error_count": 0,
     "warning_count": 0,
-    "total_nodes": 186,
-    "total_edges": 343,
+    "total_nodes": 192,
+    "total_edges": 374,
     "counts_by_tier": {
       "modeled": 136,
       "learned": 46,
-      "delta": 4
+      "delta": 10
     },
     "counts_by_type": {
       "Domain": 5,
@@ -26,7 +26,9 @@
       "UserJourney": 7,
       "Signal": 42,
       "Evolve": 4,
-      "Epic": 4
+      "Epic": 5,
+      "Story": 3,
+      "Task": 2
     },
     "metrics": {
       "functional_req_coverage_pct": 71,
@@ -2523,6 +2525,62 @@
       "name": "Remote Job Preparation Service & Printer/CNC Pipeline",
       "status": "draft",
       "source": "work/explore/active/EPIC-004-remote-job-prep-and-cnc-printer-pipeline/epic.md"
+    },
+    {
+      "id": "Epic:EPIC-010",
+      "code": "EPIC-010",
+      "type": "Epic",
+      "knowledge_tier": "delta",
+      "name": "City Map Detail, Address Highlighting & Map Provider Upgrade (Track C)",
+      "status": "ready",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "id": "Story:STORY-019",
+      "code": "STORY-019",
+      "type": "Story",
+      "knowledge_tier": "delta",
+      "name": "Sports pitches, large public parking lots & independent terrain/building heights",
+      "status": "ready",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "id": "Story:STORY-020",
+      "code": "STORY-020",
+      "type": "Story",
+      "knowledge_tier": "delta",
+      "name": "Highlight/color specific house or building by address with manual click fallback",
+      "status": "scoped",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "id": "Story:STORY-021",
+      "code": "STORY-021",
+      "type": "Story",
+      "knowledge_tier": "delta",
+      "name": "Provider-agnostic MapFeatureProvider & Overture Maps + PMTiles migration",
+      "status": "draft",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-021-overture-maps-and-pmtiles-provider.md"
+    },
+    {
+      "id": "Task:TASK-030",
+      "code": "TASK-030",
+      "type": "Task",
+      "knowledge_tier": "delta",
+      "name": "Add OSM sports pitches, filtered public parking lots & independent terrain/building heights in be",
+      "state": "planned",
+      "repo": "Repo:be",
+      "source": "work/govern/active/EPIC-010-iter-1-pitches-parking-heights/TASK-030-be-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "id": "Task:TASK-031",
+      "code": "TASK-031",
+      "type": "Task",
+      "knowledge_tier": "delta",
+      "name": "Render pitches/parking layers and expose independent terrain/building height sliders in fe",
+      "state": "planned",
+      "repo": "Repo:fe",
+      "source": "work/govern/active/EPIC-010-iter-1-pitches-parking-heights/TASK-031-fe-pitches-parking-and-independent-heights.md"
     }
   ],
   "edges": [
@@ -4583,6 +4641,192 @@
       "type": "TARGETS_REPO",
       "to": "Repo:deploy",
       "source": "work/explore/active/EPIC-004-remote-job-prep-and-cnc-printer-pipeline/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-016",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-017",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-018",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-019",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-020",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-042",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "TARGETS_REPO",
+      "to": "Repo:fe",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-001",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-010",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-002",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/epic.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-018",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-019",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-020",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "TARGETS_REPO",
+      "to": "Repo:fe",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-001",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-019",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-002",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-019-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-016",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-017",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "TARGETS_REPO",
+      "to": "Repo:fe",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-001",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-020",
+      "type": "IMPACTS_JOURNEY",
+      "to": "Journey:UJ-002",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-020-address-and-manual-building-highlight.md"
+    },
+    {
+      "from": "Story:STORY-021",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-042",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-021-overture-maps-and-pmtiles-provider.md"
+    },
+    {
+      "from": "Story:STORY-021",
+      "type": "IMPACTS_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-021-overture-maps-and-pmtiles-provider.md"
+    },
+    {
+      "from": "Story:STORY-021",
+      "type": "TARGETS_REPO",
+      "to": "Repo:be",
+      "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-021-overture-maps-and-pmtiles-provider.md"
+    },
+    {
+      "from": "Task:TASK-030",
+      "type": "EXECUTED_IN_REPO",
+      "to": "Repo:be",
+      "source": "work/govern/active/EPIC-010-iter-1-pitches-parking-heights/TASK-030-be-pitches-parking-and-independent-heights.md"
+    },
+    {
+      "from": "Task:TASK-031",
+      "type": "EXECUTED_IN_REPO",
+      "to": "Repo:fe",
+      "source": "work/govern/active/EPIC-010-iter-1-pitches-parking-heights/TASK-031-fe-pitches-parking-and-independent-heights.md"
     }
   ]
 }

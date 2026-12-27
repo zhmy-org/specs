@@ -7,7 +7,8 @@ domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
 date: 2026-12-25
-promoted_to: []
+promoted_to:
+  - EPIC-010
 ---
 
 # SIG-018: Sports pitches from OpenStreetMap are not shown on the city map
@@ -23,4 +24,4 @@ From hands-on app feedback (`fe`): Any sports pitch mapped on OpenStreetMap shou
   - `fe/src/services/overpass.ts` currently queries only `building`, `highway`, `natural=water`, `waterway=riverbank`, `leisure=park`, and `landuse=grass|forest|meadow|recreation_ground` — omitting `leisure=pitch`.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 1 — `STORY-019`)

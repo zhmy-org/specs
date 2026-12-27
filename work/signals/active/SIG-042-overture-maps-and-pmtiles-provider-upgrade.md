@@ -7,7 +7,8 @@ domain: map-studio
 actor: buyer
 reported_by: "@zhy1co"
 date: 2026-12-27
-promoted_to: []
+promoted_to:
+  - EPIC-010
 ---
 
 # SIG-042: Upgrade map feature provider from live Overpass to Overture Maps and self-hosted PMTiles
@@ -27,4 +28,4 @@ Even after adding `relation["building"]`, `way["building:part"]`, `*_link` bridg
   - Measure coverage delta on Belgrade, Novi Sad, Bela Crkva, and Tara before migrating.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 3 — `STORY-021`)

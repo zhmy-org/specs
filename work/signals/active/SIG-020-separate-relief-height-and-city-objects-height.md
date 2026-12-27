@@ -7,7 +7,8 @@ domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
 date: 2026-12-25
-promoted_to: []
+promoted_to:
+  - EPIC-010
 ---
 
 # SIG-020: Separate relief height and city objects height into distinct options
@@ -23,4 +24,4 @@ From hands-on app feedback (`fe`): Relief height and city objects height should 
   - `fe/src/components/ConfigPanel.tsx` currently exposes a single shared `maxReliefHeightMm` slider in both modes, while `buildingScale` only scales buildings proportionally in city mode.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 1 — `STORY-019`)
