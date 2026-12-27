@@ -11,9 +11,9 @@
 | ID | Priority | Requirement | Status |
 |---|---|---|---|
 | `REQ-MAP-001` | Must | Buyers can search any global location via Nominatim or pick curated regional presets (`Tara`, `Beograd — Kalemegdan`, `Kopaonik`, `Novi Sad — Centar`, `Kanjon Uvca`, `Durmitor`). | **Live** |
-| `REQ-MAP-002` | Must | An aspect-ratio-locked viewfinder on the Leaflet map synchronizes with the selected wooden frame's inner insert dimensions (`180×180`, `270×270`, `370×270`, `460×360 mm`). | **Live** |
+| `REQ-MAP-002` | Must | An aspect-ratio-locked viewfinder on the Leaflet map synchronizes with the selected wooden frame's inner insert dimensions (`180×180`, `270×270`, `370×270`, `460×360 mm`). In City mode, dynamic Leaflet `minZoom` caps both width and height to ~4 km (auto-zooming when switching from Terrain mode). | **Live** |
 | `REQ-MAP-003` | Must | Support **Terrain / Topographic Relief** mode using AWS Terrarium DEM elevation tiles with bilinear resampling, configurable smoothing (`0–4`), exaggeration, and deterministic procedural fallback when offline/rate-limited. | **Live** |
-| `REQ-MAP-004` | Must | Support **City Map** mode using OpenStreetMap Overpass data (3 mirrors) with automatic secondary fallback to OSM API 0.6 `/map` when Overpass mirrors fail, configurable building height scale, and deterministic procedural fallback when all live endpoints are unavailable. | **Live** |
+| `REQ-MAP-004` | Must | Support **City Map** mode using OpenStreetMap Overpass data (3 mirrors, latitude-aware `<= 4.5 km` window) with automatic secondary fallback to OSM API 0.6 `/map` (`0.012 × 0.016°` clamp) when Overpass mirrors fail, projecting and returning effective `qBounds` so models fill the frame edge-to-edge, configurable building height scale, and deterministic procedural fallback when all live endpoints are unavailable. | **Live** |
 | `REQ-MAP-005` | Must | Render an interactive Three.js 3D orbit preview showing the mitered solid wood frame (`Natural Oak`, `Dark Walnut`, `Nordic Ash`, `Charcoal Stained Ash`), selected relief material (`3D PLA` variants or `CNC Carved Beech`), wireframe inspection toggle, frame visibility toggle, and live engraved plaque text (title + subtitle). | **Live** |
 | `REQ-MAP-006` | Must | Export watertight Z-up Binary `.STL` in physical millimeters (`Z = 0` build plate bottom) compatible with Bambu Studio, PrusaSlicer, Cura, Aspire, and Fusion 360. | **Live** |
 | `REQ-MAP-007` | Must | Export true 16-bit Grayscale `.PNG` heightmap (65,535 elevation levels) for stair-step-free 3D CNC relief carving. | **Live** |
@@ -22,6 +22,9 @@
 | `REQ-MAP-010` | Should | Support optional `.DXF` export for direct CAD/CAM router workflows. | **Planned** (`EPIC-001` / `TASK-011`) |
 | `REQ-MAP-011` | Should | Support multi-color AMS / filament-swap height band preview. | **Planned** (`EPIC-001` / `TASK-012`) |
 | `REQ-MAP-012` | Should | Support optional STL chamfered edge / alignment lip for tighter wood frame rabbet seating. | **Planned** (`EPIC-001` / `TASK-013`) |
+| `REQ-MAP-013` | Must | Provide unified **Option A** map layer toggles (`Elevation`, `Water`, `Greenery`, `Roads`, `3D Buildings ≤ 4 km`) fetching DEM + OSM in parallel and anchoring roads/buildings onto real slopes with flat-town relief damping. | **Live** (`EPIC-005` / `TASK-023`) |
+| `REQ-MAP-014` | Must | Provide **Natural Painted Colors** vs **Single Material** preview toggle with vertex-colored elevation gradients, natural greenery (`park`, `garden`, `pitch`, `orchard`, `allotments`, `vineyard`, `wood`, `scrub`, `grassland`), vivid blue water, and grey roads/buildings. | **Live** (`EPIC-005` / `TASK-023`) |
+| `REQ-MAP-015` | Should | Support optional **Water Cutout** punching rivers and lakes completely through to `Z = 0` with watertight vertical walls, glossy blue preview backing sheet, zeroed 16-bit PNG cutout pixels, and dedicated `#water-cutout` SVG vector path. | **Live** (`EPIC-005` / `TASK-023`) |
 
 ---
 

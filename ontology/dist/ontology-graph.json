@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "ontology_name": "zhmy-workshop-unity-spec-ontology",
-  "generated_at": "2026-12-18T12:23:42.422Z",
+  "generated_at": "2026-12-27T12:00:07.712Z",
   "health": {
     "valid": true,
     "error_count": 0,
     "warning_count": 0,
-    "total_nodes": 138,
-    "total_edges": 286,
+    "total_nodes": 186,
+    "total_edges": 343,
     "counts_by_tier": {
-      "modeled": 128,
-      "learned": 6,
+      "modeled": 136,
+      "learned": 46,
       "delta": 4
     },
     "counts_by_type": {
@@ -18,22 +18,22 @@
       "Actor": 4,
       "Repository": 5,
       "Entity": 13,
-      "Contract": 9,
+      "Contract": 10,
       "Action": 7,
-      "Requirement": 46,
-      "TestCase": 30,
-      "ADR": 2,
+      "Requirement": 49,
+      "TestCase": 33,
+      "ADR": 3,
       "UserJourney": 7,
-      "Signal": 4,
-      "Evolve": 2,
+      "Signal": 42,
+      "Evolve": 4,
       "Epic": 4
     },
     "metrics": {
-      "functional_req_coverage_pct": 66,
-      "live_req_coverage_pct": 55,
+      "functional_req_coverage_pct": 71,
+      "live_req_coverage_pct": 71,
       "journey_e2e_coverage_pct": 100,
       "contract_lineage_pct": 100,
-      "open_learned_signals": 2
+      "open_learned_signals": 24
     },
     "unverified_requirements": [
       {
@@ -51,12 +51,6 @@
       {
         "id": "Req:REQ-MAP-001",
         "code": "REQ-MAP-001",
-        "status": "live",
-        "domain": "Domain:map-studio"
-      },
-      {
-        "id": "Req:REQ-MAP-002",
-        "code": "REQ-MAP-002",
         "status": "live",
         "domain": "Domain:map-studio"
       },
@@ -117,21 +111,64 @@
     ],
     "uncovered_journeys": [],
     "signal_hotspots": {
+      "Domain:web-shop": [
+        "SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers",
+        "SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service",
+        "SIG-011: Send email confirmation link before finalizing user profile creation",
+        "SIG-012: Clicking username/name opens a new tab to change password",
+        "SIG-014: Website should be properly scaled for mobile devices",
+        "SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type",
+        "SIG-021: Missing payment mock step after clicking \"Naruči\"",
+        "SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010)",
+        "SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders",
+        "SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal)"
+      ],
+      "Domain:order-management": [
+        "SIG-013: Show user order list with status and option to pay again if declined",
+        "SIG-022: Show snapshot of the 3D model in order details"
+      ],
       "Domain:map-studio": [
-        "SIG-003: City relief renders as a small patch when selected area exceeds ~4 km",
-        "SIG-004: Paint 3D relief with natural/thematic colors (water, city, greenery, mountains)"
+        "SIG-016: Add address field to color a specific house/building on the map",
+        "SIG-017: Add button to manually select a building/object when address is not found",
+        "SIG-018: Sports pitches from OpenStreetMap are not shown on the city map",
+        "SIG-019: Large public parking lots with lanes are not shown on the city map",
+        "SIG-020: Separate relief height and city objects height into distinct options",
+        "SIG-023: Remove DEM+OSM words from the 3D map model view",
+        "SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation)",
+        "SIG-025: Movement hint (right click for rotation) should not cover the 3D model",
+        "SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option",
+        "SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend",
+        "SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles"
+      ],
+      "Domain:admin-auth": [
+        "SIG-041: Add forgot-password and email reset-password flow for registered users"
       ]
     },
     "insights": [
       {
         "severity": "info",
         "category": "requirement-coverage",
-        "message": "13 of 38 functional requirements do not yet have a dedicated TC-* test case: REQ-AUTH-002, REQ-FAB-007, REQ-MAP-001, REQ-MAP-002, REQ-MAP-005, REQ-MAP-010, REQ-MAP-011, REQ-MAP-012, REQ-ORD-004, REQ-ORD-006, REQ-SHOP-001, REQ-SHOP-002, REQ-SHOP-006"
+        "message": "12 of 41 functional requirements do not yet have a dedicated TC-* test case: REQ-AUTH-002, REQ-FAB-007, REQ-MAP-001, REQ-MAP-005, REQ-MAP-010, REQ-MAP-011, REQ-MAP-012, REQ-ORD-004, REQ-ORD-006, REQ-SHOP-001, REQ-SHOP-002, REQ-SHOP-006"
       },
       {
         "severity": "actionable",
         "category": "learned-knowledge-hotspot",
-        "message": "Domain:map-studio has 2 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-003: City relief renders as a small patch when selected area exceeds ~4 km | SIG-004: Paint 3D relief with natural/thematic colors (water, city, greenery, mountains))"
+        "message": "Domain:web-shop has 10 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking \"Naruči\" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal))"
+      },
+      {
+        "severity": "actionable",
+        "category": "learned-knowledge-hotspot",
+        "message": "Domain:order-management has 2 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-013: Show user order list with status and option to pay again if declined | SIG-022: Show snapshot of the 3D model in order details)"
+      },
+      {
+        "severity": "actionable",
+        "category": "learned-knowledge-hotspot",
+        "message": "Domain:map-studio has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-018: Sports pitches from OpenStreetMap are not shown on the city map | SIG-019: Large public parking lots with lanes are not shown on the city map | SIG-020: Separate relief height and city objects height into distinct options | SIG-023: Remove DEM+OSM words from the 3D map model view | SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation) | SIG-025: Movement hint (right click for rotation) should not cover the 3D model | SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend | SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles)"
+      },
+      {
+        "severity": "actionable",
+        "category": "learned-knowledge-hotspot",
+        "message": "Domain:admin-auth has 1 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-041: Add forgot-password and email reset-password flow for registered users)"
       }
     ]
   },
@@ -179,8 +216,8 @@
       "knowledge_tier": "modeled",
       "name": "Admin Login & RBAC",
       "slug": "admin-auth",
-      "status": "planned",
-      "certification": "draft",
+      "status": "live",
+      "certification": "certified",
       "owner": "@zhy1co",
       "description": "Human staff authentication (ADMIN / OPERATOR RBAC) and scoped machine ServiceTokens for remote workshop workers.",
       "docs": {
@@ -197,8 +234,8 @@
       "knowledge_tier": "modeled",
       "name": "Order Management & Fulfillment",
       "slug": "order-management",
-      "status": "planned",
-      "certification": "draft",
+      "status": "live",
+      "certification": "certified",
       "owner": "@zhy1co",
       "description": "Authoritative order ledger, audited order lifecycle state machine, buyer tracking, and dispatch to fabrication prep.",
       "docs": {
@@ -236,7 +273,7 @@
       "kind": "human",
       "status": "live",
       "certification": "certified",
-      "description": "Shopper in Serbia or abroad browsing products, configuring 3D framed maps, placing orders, and tracking delivery.",
+      "description": "Shopper in Serbia or abroad browsing showcases as a guest, registering to unlock interactive map and 3D model customization, placing orders, and tracking delivery.",
       "source": "ontology/actors-and-repos.yaml"
     },
     {
@@ -294,7 +331,7 @@
       "github": "zhmy-workshop/fe",
       "status": "live",
       "stack": "React 19, TypeScript 5.7, Vite 6, Three.js 0.172, Leaflet 1.9",
-      "description": "Public bilingual Web Shop, live 3D/CNC Framed Map Studio, and planned Admin Portal UI.",
+      "description": "Public bilingual Web Shop with guest showcase mode, registered-user gate for interactive 3D map customization, proxied place search, Tier 1 open-shell preview rendering, zero client-side fabrication exporters, and planned Admin Portal UI.",
       "source": "ontology/actors-and-repos.yaml"
     },
     {
@@ -303,9 +340,9 @@
       "knowledge_tier": "modeled",
       "name": "be",
       "github": "zhmy-workshop/be",
-      "status": "planned",
-      "stack": "TBD (Backend API + PostgreSQL + Queue + S3/MinIO)",
-      "description": "Core REST API for catalog, admin auth, order lifecycle state machine, and fabrication queue dispatch.",
+      "status": "live",
+      "stack": "Node.js 22+, TypeScript, Fastify 5, PostgreSQL (Prisma), Zod 4, Vitest 5",
+      "description": "Private core REST API for unified user/admin auth (CUSTOMER/OPERATOR/ADMIN), protected Tier 1 Marching Squares map preview engine, cached Nominatim search proxy, admin-only fabrication exports, catalog, order lifecycle state machine, future Meshy.ai orchestration, and job queue dispatch.",
       "source": "ontology/actors-and-repos.yaml"
     },
     {
@@ -315,7 +352,7 @@
       "name": "job-prep-service",
       "github": "zhmy-workshop/job-prep-service",
       "status": "planned",
-      "stack": "TBD (Worker runtime + Slicer/CAM CLI tools)",
+      "stack": "Deferred until needed (Python / trimesh + Slicer/CAM CLI tools)",
       "description": "Outbound-only remote workshop daemon consuming queued jobs and uploading production-ready artifacts.",
       "source": "ontology/actors-and-repos.yaml"
     },
@@ -512,10 +549,10 @@
       "certification": "certified",
       "doc": "domains/map-studio/contracts.md",
       "producers": [
-        "Repo:fe"
+        "Repo:be"
       ],
       "consumers": [
-        "Repo:be",
+        "Repo:fe",
         "Repo:job-prep-service"
       ],
       "source": "ontology/contracts.yaml"
@@ -531,7 +568,7 @@
       "certification": "certified",
       "doc": "domains/map-studio/contracts.md",
       "producers": [
-        "Repo:fe",
+        "Repo:be",
         "Repo:job-prep-service"
       ],
       "consumers": [
@@ -550,7 +587,7 @@
       "certification": "certified",
       "doc": "domains/map-studio/contracts.md",
       "producers": [
-        "Repo:fe",
+        "Repo:be",
         "Repo:job-prep-service"
       ],
       "consumers": [
@@ -569,8 +606,26 @@
       "certification": "certified",
       "doc": "domains/map-studio/contracts.md",
       "producers": [
-        "Repo:fe",
+        "Repo:be",
         "Repo:job-prep-service"
+      ],
+      "consumers": [
+        "Repo:fe"
+      ],
+      "source": "ontology/contracts.yaml"
+    },
+    {
+      "id": "Contract:Tier1PreviewAPI",
+      "type": "Contract",
+      "knowledge_tier": "modeled",
+      "name": "Tier 1 Open-Shell Map Preview & Place Search REST API",
+      "kind": "rest-openapi",
+      "domain": "Domain:map-studio",
+      "status": "live",
+      "certification": "certified",
+      "doc": "domains/map-studio/contracts.md",
+      "producers": [
+        "Repo:be"
       ],
       "consumers": [
         "Repo:fe"
@@ -602,8 +657,8 @@
       "name": "Admin Session & RBAC Auth REST API",
       "kind": "rest-openapi",
       "domain": "Domain:admin-auth",
-      "status": "planned",
-      "certification": "draft",
+      "status": "live",
+      "certification": "certified",
       "doc": "domains/admin-auth/contracts.md",
       "producers": [
         "Repo:be"
@@ -706,7 +761,7 @@
       "knowledge_tier": "modeled",
       "name": "Sign In Workshop Admin or Operator",
       "domain": "Domain:admin-auth",
-      "status": "planned",
+      "status": "live",
       "actor": "Actor:admin",
       "journey": "UJ-004",
       "source": "ontology/actions.yaml"
@@ -904,6 +959,15 @@
       "name": "Dedicated Remote Job Preparation Service for Printer & CNC Processing",
       "status": "accepted",
       "source": "system/07-adr/ADR-002-dedicated-remote-job-prep-service.md"
+    },
+    {
+      "id": "ADR:ADR-003",
+      "code": "ADR-003",
+      "type": "ADR",
+      "knowledge_tier": "modeled",
+      "name": "Node.js/TypeScript Backend, Tier 1 Preview Protection & Registered-User Customization Gate",
+      "status": "accepted",
+      "source": "system/07-adr/ADR-003-node-ts-backend-tier1-preview-and-account-gated-customization.md"
     },
     {
       "id": "Req:REQ-AUTH-001",
@@ -1204,7 +1268,7 @@
       "knowledge_tier": "modeled",
       "domain": "Domain:map-studio",
       "priority": "Must",
-      "name": "An aspect-ratio-locked viewfinder on the Leaflet map synchronizes with the selected wooden frame's inner insert dimensions (`180×180`, `270×270`, `370×270`, `460×360 mm`).",
+      "name": "An aspect-ratio-locked viewfinder on the Leaflet map synchronizes with the selected wooden frame's inner insert dimensions (`180×180`, `270×270`, `370×270`, `460×360 mm`). In City mode, dynamic Leaflet `minZoom` caps both width and height to ~4 km (auto-zooming when switching from Terrain mode).",
       "status": "live",
       "source": "domains/map-studio/requirements.md"
     },
@@ -1228,7 +1292,7 @@
       "knowledge_tier": "modeled",
       "domain": "Domain:map-studio",
       "priority": "Must",
-      "name": "Support **City Map** mode using OpenStreetMap Overpass data (3 mirrors) with automatic secondary fallback to OSM API 0.6 `/map` when Overpass mirrors fail, configurable building height scale, and deterministic procedural fallback when all live endpoints are unavailable.",
+      "name": "Support **City Map** mode using OpenStreetMap Overpass data (3 mirrors, latitude-aware `<= 4.5 km` window) with automatic secondary fallback to OSM API 0.6 `/map` (`0.012 × 0.016°` clamp) when Overpass mirrors fail, projecting and returning effective `qBounds` so models fill the frame edge-to-edge, configurable building height scale, and deterministic procedural fallback when all live endpoints are unavailable.",
       "status": "live",
       "source": "domains/map-studio/requirements.md"
     },
@@ -1326,6 +1390,42 @@
       "priority": "Should",
       "name": "Support optional STL chamfered edge / alignment lip for tighter wood frame rabbet seating.",
       "status": "planned",
+      "source": "domains/map-studio/requirements.md"
+    },
+    {
+      "id": "Req:REQ-MAP-013",
+      "code": "REQ-MAP-013",
+      "type": "Requirement",
+      "subtype": "Functional",
+      "knowledge_tier": "modeled",
+      "domain": "Domain:map-studio",
+      "priority": "Must",
+      "name": "Provide unified **Option A** map layer toggles (`Elevation`, `Water`, `Greenery`, `Roads`, `3D Buildings ≤ 4 km`) fetching DEM + OSM in parallel and anchoring roads/buildings onto real slopes with flat-town relief damping.",
+      "status": "live",
+      "source": "domains/map-studio/requirements.md"
+    },
+    {
+      "id": "Req:REQ-MAP-014",
+      "code": "REQ-MAP-014",
+      "type": "Requirement",
+      "subtype": "Functional",
+      "knowledge_tier": "modeled",
+      "domain": "Domain:map-studio",
+      "priority": "Must",
+      "name": "Provide **Natural Painted Colors** vs **Single Material** preview toggle with vertex-colored elevation gradients, natural greenery (`park`, `garden`, `pitch`, `orchard`, `allotments`, `vineyard`, `wood`, `scrub`, `grassland`), vivid blue water, and grey roads/buildings.",
+      "status": "live",
+      "source": "domains/map-studio/requirements.md"
+    },
+    {
+      "id": "Req:REQ-MAP-015",
+      "code": "REQ-MAP-015",
+      "type": "Requirement",
+      "subtype": "Functional",
+      "knowledge_tier": "modeled",
+      "domain": "Domain:map-studio",
+      "priority": "Should",
+      "name": "Support optional **Water Cutout** punching rivers and lakes completely through to `Z = 0` with watertight vertical walls, glossy blue preview backing sheet, zeroed 16-bit PNG cutout pixels, and dedicated `#water-cutout` SVG vector path.",
+      "status": "live",
       "source": "domains/map-studio/requirements.md"
     },
     {
@@ -1430,6 +1530,47 @@
       "name": "Load City map (e.g. Beograd — Kalemegdan) -> `fetchCityData` automatically falls back to `api.openstreetmap.org/api/0.6/map` and renders real OSM buildings/roads (`source: 'osm-overpass'`) without procedural fallback",
       "verifies_reqs": [
         "REQ-MAP-004"
+      ],
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "id": "Test:TC-MAP-009",
+      "code": "TC-MAP-009",
+      "type": "TestCase",
+      "subtype": "Integration / Browser",
+      "knowledge_tier": "modeled",
+      "domain": "Domain:map-studio",
+      "name": "Try zooming out past ~4 km and generate city model (Overpass or OSM API 0.6 fallback) -> Leaflet enforces dynamic `minZoom` keeping both width and height `<= ~4 km` (auto-zooming from Terrain); generated 3D city model projects against `qBounds` and fills the wooden frame edge-to-edge with no empty center-patch margins",
+      "verifies_reqs": [
+        "REQ-MAP-002",
+        "REQ-MAP-004"
+      ],
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "id": "Test:TC-MAP-010",
+      "code": "TC-MAP-010",
+      "type": "TestCase",
+      "subtype": "Integration / Browser",
+      "knowledge_tier": "modeled",
+      "domain": "Domain:map-studio",
+      "name": "Load **Tara** (elevation + water + greenery + roads) and **Bela Crkva** (with 3D buildings enabled) -> Elevation gradient, natural green parks/orchards/forests/pitches, vivid blue water, and grey roads/buildings render smoothly with zero console errors; buildings sit firmly anchored on terrain slopes",
+      "verifies_reqs": [
+        "REQ-MAP-013",
+        "REQ-MAP-014"
+      ],
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "id": "Test:TC-MAP-011",
+      "code": "TC-MAP-011",
+      "type": "TestCase",
+      "subtype": "Integration / Browser",
+      "knowledge_tier": "modeled",
+      "domain": "Domain:map-studio",
+      "name": "Preview 3D model and export `.STL` / 16-bit `.PNG` / `.SVG` / `.JSON` -> Water polygons and linear rivers cut completely through `baseGeometry` to `Z = 0` with outward vertical manifold walls; glossy blue backing plane shows through holes in 3D; PNG zeroes cutout pixels; SVG emits `<g id=\"water-cutout\">`",
+      "verifies_reqs": [
+        "REQ-MAP-015"
       ],
       "source": "domains/map-studio/test-cases.md"
     },
@@ -1804,28 +1945,292 @@
       "source": "system/08-user-journeys.md"
     },
     {
-      "id": "Signal:SIG-003",
-      "code": "SIG-003",
+      "id": "Signal:SIG-009",
+      "code": "SIG-009",
       "type": "Signal",
       "knowledge_tier": "learned",
-      "name": "City relief renders as a small patch when selected area exceeds ~4 km",
-      "signal_type": "problem",
-      "status": "new",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-003-city-area-wider-than-data.md"
+      "name": "Simplify storefront UI for shoppers and gate extended customization for committed shoppers",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/active/SIG-009-simplify-shopper-ui-progressive-customization.md"
     },
     {
-      "id": "Signal:SIG-004",
-      "code": "SIG-004",
+      "id": "Signal:SIG-010",
+      "code": "SIG-010",
       "type": "Signal",
       "knowledge_tier": "learned",
-      "name": "Paint 3D relief with natural/thematic colors (water, city, greenery, mountains)",
+      "name": "Prepare 3D-printable figurines from uploaded images as a new workshop service",
       "signal_type": "idea",
-      "status": "new",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/active/SIG-010-image-to-3d-figurine-service.md"
+    },
+    {
+      "id": "Signal:SIG-011",
+      "code": "SIG-011",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Send email confirmation link before finalizing user profile creation",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-011-email-confirmation-before-profile-creation.md"
+    },
+    {
+      "id": "Signal:SIG-012",
+      "code": "SIG-012",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Clicking username/name opens a new tab to change password",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-012-profile-tab-change-password.md"
+    },
+    {
+      "id": "Signal:SIG-013",
+      "code": "SIG-013",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Show user order list with status and option to pay again if declined",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:order-management",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-013-user-orders-list-status-and-retry-payment.md"
+    },
+    {
+      "id": "Signal:SIG-014",
+      "code": "SIG-014",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Website should be properly scaled for mobile devices",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-014-mobile-responsive-scaling.md"
+    },
+    {
+      "id": "Signal:SIG-015",
+      "code": "SIG-015",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Replace Planina Tara hero 2D picture with side-by-side comparison per map type",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-015-replace-planina-tara-hero-with-per-type-comparisons.md"
+    },
+    {
+      "id": "Signal:SIG-016",
+      "code": "SIG-016",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add address field to color a specific house/building on the map",
+      "signal_type": "idea",
+      "status": "enriched",
       "domain": "Domain:map-studio",
       "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-004-paint-relief-natural-colors.md"
+      "source": "work/signals/active/SIG-016-color-house-building-by-address.md"
+    },
+    {
+      "id": "Signal:SIG-017",
+      "code": "SIG-017",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add button to manually select a building/object when address is not found",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-017-manual-building-selection-fallback.md"
+    },
+    {
+      "id": "Signal:SIG-018",
+      "code": "SIG-018",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Sports pitches from OpenStreetMap are not shown on the city map",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-018-city-map-missing-sports-pitches.md"
+    },
+    {
+      "id": "Signal:SIG-019",
+      "code": "SIG-019",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Large public parking lots with lanes are not shown on the city map",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-019-city-map-missing-large-public-parking-lots.md"
+    },
+    {
+      "id": "Signal:SIG-020",
+      "code": "SIG-020",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Separate relief height and city objects height into distinct options",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-020-separate-relief-height-and-city-objects-height.md"
+    },
+    {
+      "id": "Signal:SIG-021",
+      "code": "SIG-021",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Missing payment mock step after clicking \"Naruči\"",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-021-add-payment-mock-after-order-click.md"
+    },
+    {
+      "id": "Signal:SIG-022",
+      "code": "SIG-022",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Show snapshot of the 3D model in order details",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:order-management",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-022-order-details-3d-model-snapshot.md"
+    },
+    {
+      "id": "Signal:SIG-023",
+      "code": "SIG-023",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Remove DEM+OSM words from the 3D map model view",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-023-remove-dem-osm-label-on-3d-model.md"
+    },
+    {
+      "id": "Signal:SIG-024",
+      "code": "SIG-024",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Remove technical stats strip below map preview (dimensions, triangles, elevation)",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-024-remove-technical-stats-strip-below-preview.md"
+    },
+    {
+      "id": "Signal:SIG-025",
+      "code": "SIG-025",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Movement hint (right click for rotation) should not cover the 3D model",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-025-movement-hint-should-not-cover-3d-model.md"
+    },
+    {
+      "id": "Signal:SIG-026",
+      "code": "SIG-026",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Rename \"material\" label to \"color\" for natural colors vs. one color option",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-026-rename-one-material-option-to-one-color.md"
+    },
+    {
+      "id": "Signal:SIG-029",
+      "code": "SIG-029",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-029-plaque-title-max-length-mismatch.md"
+    },
+    {
+      "id": "Signal:SIG-038",
+      "code": "SIG-038",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010)",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-038-finops-spend-guardrails-for-paid-generation.md"
+    },
+    {
+      "id": "Signal:SIG-039",
+      "code": "SIG-039",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Persist shopping cart across reloads and prevent empty-layer or duplicate orders",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-039-persist-cart-and-prevent-empty-or-duplicate-orders.md"
+    },
+    {
+      "id": "Signal:SIG-040",
+      "code": "SIG-040",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal)",
+      "signal_type": "problem",
+      "status": "enriched",
+      "domain": "Domain:web-shop",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/active/SIG-040-storefront-ux-feedback-and-accessibility-fixes.md"
+    },
+    {
+      "id": "Signal:SIG-041",
+      "code": "SIG-041",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add forgot-password and email reset-password flow for registered users",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:admin-auth",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/active/SIG-041-forgot-and-reset-password-flow.md"
+    },
+    {
+      "id": "Signal:SIG-042",
+      "code": "SIG-042",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Replace live Overpass map provider with Overture Maps and self-hosted PMTiles",
+      "signal_type": "idea",
+      "status": "enriched",
+      "domain": "Domain:map-studio",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/active/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
     },
     {
       "id": "Signal:SIG-001",
@@ -1852,6 +2257,198 @@
       "source": "work/signals/done/SIG-002-city-mode-overpass-outage.md"
     },
     {
+      "id": "Signal:SIG-003",
+      "code": "SIG-003",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "City relief renders as a small patch when selected area exceeds ~4 km",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-003-city-area-wider-than-data.md"
+    },
+    {
+      "id": "Signal:SIG-004",
+      "code": "SIG-004",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Paint 3D relief with natural/thematic colors (water, city, greenery, mountains)",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-004-paint-relief-natural-colors.md"
+    },
+    {
+      "id": "Signal:SIG-005",
+      "code": "SIG-005",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Combine real DEM elevation with city features and cut water through for glossy backing layer",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-005-unified-elevation-city-and-water-cutout.md"
+    },
+    {
+      "id": "Signal:SIG-006",
+      "code": "SIG-006",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Protect STL exports and move map generation logic into a backend service",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-006-protect-fabrication-logic-and-stl-exports.md"
+    },
+    {
+      "id": "Signal:SIG-007",
+      "code": "SIG-007",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-007-custom-poi-icon-marker.md"
+    },
+    {
+      "id": "Signal:SIG-008",
+      "code": "SIG-008",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Build Admin UI for workshop orders, fabrication files, and job monitoring",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:admin-auth",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-008-build-admin-ui.md"
+    },
+    {
+      "id": "Signal:SIG-027",
+      "code": "SIG-027",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Align inner frame dimensions with Bambu Lab 25x25 cm printing plate",
+      "signal_type": "workshop-issue",
+      "status": "done",
+      "domain": "Domain:job-prep-and-fabrication",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-027-frame-dimensions-bambu-lab-25x25-plate.md"
+    },
+    {
+      "id": "Signal:SIG-028",
+      "code": "SIG-028",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Guard 3D preview decoder against corrupted base64 or non-finite floats",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-028-preview-decoder-corrupted-payload-guard.md"
+    },
+    {
+      "id": "Signal:SIG-030",
+      "code": "SIG-030",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Proxy place search through backend for user privacy and Nominatim rate limits",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-030-proxy-place-search-through-backend-for-privacy-and-limits.md"
+    },
+    {
+      "id": "Signal:SIG-031",
+      "code": "SIG-031",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Remediate npm audit dependency vulnerabilities in backend (be)",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:admin-auth",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-031-be-npm-audit-dependency-vulnerabilities.md"
+    },
+    {
+      "id": "Signal:SIG-032",
+      "code": "SIG-032",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add HTTP security headers middleware (@fastify/helmet) to backend (be)",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:admin-auth",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-032-be-add-http-security-headers.md"
+    },
+    {
+      "id": "Signal:SIG-033",
+      "code": "SIG-033",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Fix be test timeout in maps.test.ts and Node 22 scrypt assertion in auth.test.ts",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-033-be-test-timeout-and-node22-hash-assertion.md"
+    },
+    {
+      "id": "Signal:SIG-034",
+      "code": "SIG-034",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Render Preview3D on demand instead of continuous requestAnimationFrame loop",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-034-preview3d-on-demand-render-loop.md"
+    },
+    {
+      "id": "Signal:SIG-035",
+      "code": "SIG-035",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Cap max map bbox and fix elevation.ts z=8 tile-explosion DoS",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-035-cap-map-bbox-and-fix-elevation-tile-explosion.md"
+    },
+    {
+      "id": "Signal:SIG-036",
+      "code": "SIG-036",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Fix auth.ts Argon2id timing enumeration, sync event-loop stall, and session cleanup",
+      "signal_type": "problem",
+      "status": "explored",
+      "domain": "Domain:admin-auth",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-036-fix-auth-timing-leak-and-sync-argon2-stall.md"
+    },
+    {
+      "id": "Signal:SIG-037",
+      "code": "SIG-037",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Add HTTP gzip/brotli compression, quantized cache keys, and pre-baked preset previews",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-037-add-http-compression-cache-quantization-and-preset-previews.md"
+    },
+    {
       "id": "Evolve:EVO-001",
       "code": "EVO-001",
       "type": "Evolve",
@@ -1870,6 +2467,26 @@
       "status": "observing",
       "epic": "EPIC-001",
       "source": "work/evolve/active/EVO-002-city-data-reliability.md"
+    },
+    {
+      "id": "Evolve:EVO-003",
+      "code": "EVO-003",
+      "type": "Evolve",
+      "knowledge_tier": "learned",
+      "name": "Protected Backend, Tier 1 Preview, Hardening & Map Geometry Quality Outcomes",
+      "status": "observing",
+      "epic": "EPIC-007",
+      "source": "work/evolve/active/EVO-003-protected-backend-and-map-hardening.md"
+    },
+    {
+      "id": "Evolve:EVO-004",
+      "code": "EVO-004",
+      "type": "Evolve",
+      "knowledge_tier": "learned",
+      "name": "POI Markers, Glue-In Pin Sockets, X2D Frame Sizes, Printability Check & Admin Portal",
+      "status": "observing",
+      "epic": "EPIC-008",
+      "source": "work/evolve/active/EVO-004-poi-markers-admin-portal-and-printability.md"
     },
     {
       "id": "Epic:EPIC-001",
@@ -1931,6 +2548,12 @@
       "from": "Repo:fe",
       "type": "IMPLEMENTS_DOMAIN",
       "to": "Domain:order-management",
+      "source": "ontology/actors-and-repos.yaml"
+    },
+    {
+      "from": "Repo:be",
+      "type": "IMPLEMENTS_DOMAIN",
+      "to": "Domain:map-studio",
       "source": "ontology/actors-and-repos.yaml"
     },
     {
@@ -2114,13 +2737,13 @@
       "source": "ontology/contracts.yaml"
     },
     {
-      "from": "Repo:fe",
+      "from": "Repo:be",
       "type": "PRODUCES_CONTRACT",
       "to": "Contract:JobSheetJSON",
       "source": "ontology/contracts.yaml"
     },
     {
-      "from": "Repo:be",
+      "from": "Repo:fe",
       "type": "CONSUMES_CONTRACT",
       "to": "Contract:JobSheetJSON",
       "source": "ontology/contracts.yaml"
@@ -2138,7 +2761,7 @@
       "source": "ontology/contracts.yaml"
     },
     {
-      "from": "Repo:fe",
+      "from": "Repo:be",
       "type": "PRODUCES_CONTRACT",
       "to": "Contract:BinarySTLSpec",
       "source": "ontology/contracts.yaml"
@@ -2162,7 +2785,7 @@
       "source": "ontology/contracts.yaml"
     },
     {
-      "from": "Repo:fe",
+      "from": "Repo:be",
       "type": "PRODUCES_CONTRACT",
       "to": "Contract:Heightmap16BitPNG",
       "source": "ontology/contracts.yaml"
@@ -2186,7 +2809,7 @@
       "source": "ontology/contracts.yaml"
     },
     {
-      "from": "Repo:fe",
+      "from": "Repo:be",
       "type": "PRODUCES_CONTRACT",
       "to": "Contract:LayeredSVGSpec",
       "source": "ontology/contracts.yaml"
@@ -2201,6 +2824,30 @@
       "from": "Repo:fe",
       "type": "CONSUMES_CONTRACT",
       "to": "Contract:LayeredSVGSpec",
+      "source": "ontology/contracts.yaml"
+    },
+    {
+      "from": "Contract:Tier1PreviewAPI",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "ontology/contracts.yaml"
+    },
+    {
+      "from": "Contract:Tier1PreviewAPI",
+      "type": "GOVERNS_ENTITY",
+      "to": "Entity:CityData",
+      "source": "ontology/contracts.yaml"
+    },
+    {
+      "from": "Repo:be",
+      "type": "PRODUCES_CONTRACT",
+      "to": "Contract:Tier1PreviewAPI",
+      "source": "ontology/contracts.yaml"
+    },
+    {
+      "from": "Repo:fe",
+      "type": "CONSUMES_CONTRACT",
+      "to": "Contract:Tier1PreviewAPI",
       "source": "ontology/contracts.yaml"
     },
     {
@@ -2348,6 +2995,12 @@
       "source": "ontology/actions.yaml"
     },
     {
+      "from": "Repo:be",
+      "type": "IMPLEMENTS_ACTION",
+      "to": "Action:ConfigureFramedMap",
+      "source": "ontology/actions.yaml"
+    },
+    {
       "from": "Action:ConfigureFramedMap",
       "type": "READS_ENTITY",
       "to": "Entity:FrameSize",
@@ -2378,6 +3031,12 @@
       "source": "ontology/actions.yaml"
     },
     {
+      "from": "Action:ConfigureFramedMap",
+      "type": "USES_CONTRACT",
+      "to": "Contract:Tier1PreviewAPI",
+      "source": "ontology/actions.yaml"
+    },
+    {
       "from": "Action:ExportFabricationPackage",
       "type": "OWNED_BY_DOMAIN",
       "to": "Domain:map-studio",
@@ -2396,7 +3055,7 @@
       "source": "ontology/actions.yaml"
     },
     {
-      "from": "Repo:fe",
+      "from": "Repo:be",
       "type": "IMPLEMENTS_ACTION",
       "to": "Action:ExportFabricationPackage",
       "source": "ontology/actions.yaml"
@@ -3032,6 +3691,24 @@
       "source": "domains/map-studio/requirements.md"
     },
     {
+      "from": "Req:REQ-MAP-013",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "domains/map-studio/requirements.md"
+    },
+    {
+      "from": "Req:REQ-MAP-014",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "domains/map-studio/requirements.md"
+    },
+    {
+      "from": "Req:REQ-MAP-015",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "domains/map-studio/requirements.md"
+    },
+    {
       "from": "Test:TC-MAP-001",
       "type": "OWNED_BY_DOMAIN",
       "to": "Domain:map-studio",
@@ -3131,6 +3808,54 @@
       "from": "Test:TC-MAP-008",
       "type": "VERIFIES_REQUIREMENT",
       "to": "Req:REQ-MAP-004",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-009",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-009",
+      "type": "VERIFIES_REQUIREMENT",
+      "to": "Req:REQ-MAP-002",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-009",
+      "type": "VERIFIES_REQUIREMENT",
+      "to": "Req:REQ-MAP-004",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-010",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-010",
+      "type": "VERIFIES_REQUIREMENT",
+      "to": "Req:REQ-MAP-013",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-010",
+      "type": "VERIFIES_REQUIREMENT",
+      "to": "Req:REQ-MAP-014",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-011",
+      "type": "OWNED_BY_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "domains/map-studio/test-cases.md"
+    },
+    {
+      "from": "Test:TC-MAP-011",
+      "type": "VERIFIES_REQUIREMENT",
+      "to": "Req:REQ-MAP-015",
       "source": "domains/map-studio/test-cases.md"
     },
     {
@@ -3530,16 +4255,148 @@
       "source": "system/08-user-journeys.md"
     },
     {
-      "from": "Signal:SIG-003",
+      "from": "Signal:SIG-009",
       "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-003-city-area-wider-than-data.md"
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-009-simplify-shopper-ui-progressive-customization.md"
     },
     {
-      "from": "Signal:SIG-004",
+      "from": "Signal:SIG-010",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-010-image-to-3d-figurine-service.md"
+    },
+    {
+      "from": "Signal:SIG-011",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-011-email-confirmation-before-profile-creation.md"
+    },
+    {
+      "from": "Signal:SIG-012",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-012-profile-tab-change-password.md"
+    },
+    {
+      "from": "Signal:SIG-013",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:order-management",
+      "source": "work/signals/active/SIG-013-user-orders-list-status-and-retry-payment.md"
+    },
+    {
+      "from": "Signal:SIG-014",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-014-mobile-responsive-scaling.md"
+    },
+    {
+      "from": "Signal:SIG-015",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-015-replace-planina-tara-hero-with-per-type-comparisons.md"
+    },
+    {
+      "from": "Signal:SIG-016",
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-004-paint-relief-natural-colors.md"
+      "source": "work/signals/active/SIG-016-color-house-building-by-address.md"
+    },
+    {
+      "from": "Signal:SIG-017",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-017-manual-building-selection-fallback.md"
+    },
+    {
+      "from": "Signal:SIG-018",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-018-city-map-missing-sports-pitches.md"
+    },
+    {
+      "from": "Signal:SIG-019",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-019-city-map-missing-large-public-parking-lots.md"
+    },
+    {
+      "from": "Signal:SIG-020",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-020-separate-relief-height-and-city-objects-height.md"
+    },
+    {
+      "from": "Signal:SIG-021",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-021-add-payment-mock-after-order-click.md"
+    },
+    {
+      "from": "Signal:SIG-022",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:order-management",
+      "source": "work/signals/active/SIG-022-order-details-3d-model-snapshot.md"
+    },
+    {
+      "from": "Signal:SIG-023",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-023-remove-dem-osm-label-on-3d-model.md"
+    },
+    {
+      "from": "Signal:SIG-024",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-024-remove-technical-stats-strip-below-preview.md"
+    },
+    {
+      "from": "Signal:SIG-025",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-025-movement-hint-should-not-cover-3d-model.md"
+    },
+    {
+      "from": "Signal:SIG-026",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-026-rename-one-material-option-to-one-color.md"
+    },
+    {
+      "from": "Signal:SIG-029",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-029-plaque-title-max-length-mismatch.md"
+    },
+    {
+      "from": "Signal:SIG-038",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-038-finops-spend-guardrails-for-paid-generation.md"
+    },
+    {
+      "from": "Signal:SIG-039",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-039-persist-cart-and-prevent-empty-or-duplicate-orders.md"
+    },
+    {
+      "from": "Signal:SIG-040",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-040-storefront-ux-feedback-and-accessibility-fixes.md"
+    },
+    {
+      "from": "Signal:SIG-041",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/signals/active/SIG-041-forgot-and-reset-password-flow.md"
+    },
+    {
+      "from": "Signal:SIG-042",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/active/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
     },
     {
       "from": "Signal:SIG-001",
@@ -3554,6 +4411,102 @@
       "source": "work/signals/done/SIG-002-city-mode-overpass-outage.md"
     },
     {
+      "from": "Signal:SIG-003",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-003-city-area-wider-than-data.md"
+    },
+    {
+      "from": "Signal:SIG-004",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-004-paint-relief-natural-colors.md"
+    },
+    {
+      "from": "Signal:SIG-005",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-005-unified-elevation-city-and-water-cutout.md"
+    },
+    {
+      "from": "Signal:SIG-006",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-006-protect-fabrication-logic-and-stl-exports.md"
+    },
+    {
+      "from": "Signal:SIG-007",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-007-custom-poi-icon-marker.md"
+    },
+    {
+      "from": "Signal:SIG-008",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/signals/done/SIG-008-build-admin-ui.md"
+    },
+    {
+      "from": "Signal:SIG-027",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:job-prep-and-fabrication",
+      "source": "work/signals/done/SIG-027-frame-dimensions-bambu-lab-25x25-plate.md"
+    },
+    {
+      "from": "Signal:SIG-028",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-028-preview-decoder-corrupted-payload-guard.md"
+    },
+    {
+      "from": "Signal:SIG-030",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-030-proxy-place-search-through-backend-for-privacy-and-limits.md"
+    },
+    {
+      "from": "Signal:SIG-031",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/signals/done/SIG-031-be-npm-audit-dependency-vulnerabilities.md"
+    },
+    {
+      "from": "Signal:SIG-032",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/signals/done/SIG-032-be-add-http-security-headers.md"
+    },
+    {
+      "from": "Signal:SIG-033",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-033-be-test-timeout-and-node22-hash-assertion.md"
+    },
+    {
+      "from": "Signal:SIG-034",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-034-preview3d-on-demand-render-loop.md"
+    },
+    {
+      "from": "Signal:SIG-035",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-035-cap-map-bbox-and-fix-elevation-tile-explosion.md"
+    },
+    {
+      "from": "Signal:SIG-036",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:admin-auth",
+      "source": "work/signals/done/SIG-036-fix-auth-timing-leak-and-sync-argon2-stall.md"
+    },
+    {
+      "from": "Signal:SIG-037",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-037-add-http-compression-cache-quantization-and-preset-previews.md"
+    },
+    {
       "from": "Epic:EPIC-001",
       "type": "MOTIVATED_BY_SIGNAL",
       "to": "Signal:SIG-001",
@@ -3563,6 +4516,12 @@
       "from": "Epic:EPIC-001",
       "type": "MOTIVATED_BY_SIGNAL",
       "to": "Signal:SIG-002",
+      "source": "work/explore/active/EPIC-001-framed-3d-map-studio/epic.md"
+    },
+    {
+      "from": "Epic:EPIC-001",
+      "type": "MOTIVATED_BY_SIGNAL",
+      "to": "Signal:SIG-003",
       "source": "work/explore/active/EPIC-001-framed-3d-map-studio/epic.md"
     },
     {

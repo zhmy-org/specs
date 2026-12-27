@@ -9,6 +9,7 @@ actions:
     journey: UJ-001
     implemented_in:
       - Repo:fe
+      - Repo:be
     reads:
       - Entity:FrameSize
       - Entity:WoodFinish
@@ -16,6 +17,8 @@ actions:
     mutates:
       - Entity:TerrainGrid
       - Entity:CityData
+    produces_contracts:
+      - Contract:Tier1PreviewAPI
 
   - id: Action:ExportFabricationPackage
     name: Export Millimeter-Accurate Fabrication Files
@@ -24,7 +27,7 @@ actions:
     actor: Actor:operator
     journey: UJ-002
     implemented_in:
-      - Repo:fe
+      - Repo:be
     reads:
       - Entity:TerrainGrid
       - Entity:CityData
@@ -58,7 +61,7 @@ actions:
   - id: Action:AuthenticateStaff
     name: Sign In Workshop Admin or Operator
     domain: Domain:admin-auth
-    status: planned
+    status: live
     actor: Actor:admin
     journey: UJ-004
     implemented_in:

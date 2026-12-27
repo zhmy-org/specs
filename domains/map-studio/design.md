@@ -1,7 +1,7 @@
 # Domain Design — Framed 3D & CNC Map Studio (`map-studio`)
 
-> **Status:** **Live (v1)** — Baseline captured from `fe`
-> **Last Updated:** 2026-12-16
+> **Status:** **Live (v1.5)** — Protected map engine in `be`; Tier 1 preview & UI in `fe`
+> **Last Updated:** 2026-12-27
 
 ---
 
@@ -29,9 +29,12 @@
 
 ---
 
-## 4. External Dependencies
-- **Leaflet + OpenStreetMap Tiles:** 2D map viewport.
-- **Nominatim:** Place/address geocoding search.
-- **AWS Terrarium DEM Tiles:** Terrain elevation data.
-- **OSM Overpass API + OSM API 0.6 `/map` Fallback (`overpass.ts`):** City vector geometry (buildings, roads, water, parks). Queries 3 Overpass mirrors (`overpass-api.de`, `overpass.kumi.systems`, `overpass.private.coffee`) using `out tags geom;` and a `0.025 × 0.035°` clamp; if all Overpass mirrors fail or return empty, falls back to `https://api.openstreetmap.org/api/0.6/map?bbox=...` (`0.012 × 0.016°` clamp, 25 s timeout, client-side `nodeMap` resolution) before degrading to deterministic procedural geometry.
-- **Three.js:** Real-time 3D framed preview.
+## 4. External Dependencies & Engine Architecture
+- **Leaflet + OpenStreetMap Tiles (`fe`):** 2D map viewport.
+- **Place Search Proxy (`be` `GET /api/v1/maps/search`):** Rate-limited, cached proxy over OpenStreetMap Nominatim with compliant `User-Agent` (zero direct browser calls to Nominatim).
+- **AWS Terrarium DEM Tiles (`be/src/map-engine/elevation.ts`):** Terrain elevation data capped at `MAX_BBOX_SPAN_DEG = 3.0`, `MAX_BBOX_SPAN_KM = 250`, and `MAX_ELEVATION_TILES = 16` (scanning `z = 14..0`, never falling back to `z = 8`).
+- **OSM Overpass API + OSM API 0.6 `/map` Fallback (`be/src/map-engine/overpass.ts`):** Two-output Overpass QL (`out tags geom;` for ways; `out geom;` for multipolygon water, building, and bridge relations so member rings and island/courtyard holes stay intact). Supports regional overlays (`<= 25 km`) and full city detail (`<= 4.5 km`), including `building:part`, `relation["building"]` with courtyard holes, `*_link` bridge ramps, `man_made=bridge` decks, and rail/tram bridges (caps: `7,500` buildings, `3,500` roads). Greenery covers `park`, `garden`, `pitch`, `nature_reserve`, `wood`, `scrub`, `grassland`, `grass`, `forest`, `meadow`, `recreation_ground`, `village_green`, `orchard`, `allotments`, and `vineyard`. *(Future upgrade to Overture Maps + PMTiles tracked in `SIG-042`.)*
+- **Unified Map Mesh Builder (`be/src/map-engine/meshBuilder.ts`):**
+  - `buildUnifiedMapMeshes` (watertight mm solid for `OPERATOR`/`ADMIN` exports) and `buildTier1Preview` (decimated `MAX_PREVIEW_GRID = 112` open-shell normalized `[-0.5, +0.5]` preview with recessed inner shoreline walls, omitting bottom cap and outer perimeter walls).
+  - Combines DEM elevation (`sampleZ`) with OSM layers, vertex-painted natural colors (`SIG-004`), flat-town relief damping, sloped road/water ribbons, bridge decks, hillside-anchored building foundations with courtyard holes, **Marching Squares sub-cell SDF water cutouts** (dilated shoreline band for smooth diagonal/curved edges), and **Option A SDF bank-snap + implicit bank-to-bank bridges** (`resolveRoadOverWater`) with slimmer waterway cutout radii (`river: 0.0085`, `canal: 0.0065`, `stream: 0.005`).
+- **Three.js (`fe/src/components/Preview3D.tsx` + `src/services/previewDecoder.ts`):** Validated Tier 1 decoder (`InvalidPreviewPayloadError`), single-flight guarded on-demand `rAF` scheduler (smooth mobile/desktop orbiting, idle when settled), crisp `1024×1024` shadow map (`d = 3.2`, `normalBias = 0.018`, `shadowSide: THREE.FrontSide`), glossy blue backing sheet aligned flush beneath Tier 1's recessed shoreline lip, and `350ms` debounced live updates strictly for **Fine-Tuning** controls.
