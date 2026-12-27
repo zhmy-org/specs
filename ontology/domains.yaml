@@ -44,8 +44,8 @@ domains:
   - id: Domain:order-management
     slug: order-management
     name: Order Management & Fulfillment
-    status: planned
-    certification: draft
+    status: live
+    certification: certified
     owner: "@zhy1co"
     description: Authoritative order ledger, audited order lifecycle state machine, buyer tracking, and dispatch to fabrication prep.
     docs:

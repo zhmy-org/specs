@@ -2,12 +2,13 @@
 id: SIG-027
 title: Align inner frame dimensions with Bambu Lab 25x25 cm printing plate
 type: workshop-issue
-status: enriched
+status: done
 domain: job-prep-and-fabrication
 actor: operator
 reported_by: "@milicaglumicic-speedstep"
 date: 2026-12-25
-promoted_to: []
+promoted_to:
+  - EPIC-008
 ---
 
 # SIG-027: Align inner frame dimensions with Bambu Lab 25x25 cm printing plate
@@ -23,4 +24,4 @@ From hands-on app/workshop feedback: Dimensions should accommodate the **Bambu L
   - `FRAME_SIZES` (`180×180`, `270×270`, `370×270`, and `460×360 mm` — `270×270 mm` exceeds a single 25×25 cm Bambu Lab plate) is currently defined in **both** `fe/src/data/catalog.ts` (`3d6f978`) and `be/src/map-engine/catalog.ts` (`f8b2de5`). Both repositories must stay aligned when updating to Bambu Lab `25×25 cm` plate multiples.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Promoted to `02-explore/` (`EPIC-008`) and delivered across `be` (`TASK-028`) and `fe` (`TASK-029`) with X2D-aligned presets (`20×20`, `30×30`, `54×30`, `54×54`) + `custom` (`1×1`–`8×8` plates).

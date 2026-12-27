@@ -2,7 +2,7 @@
 id: STORY-014
 type: story
 title: Custom predefined 3D-printable POI icon markers
-status: ready
+status: archived
 signals:
   - SIG-007
 epic: EPIC-008
@@ -38,5 +38,5 @@ date: 2026-12-27
 4. Admin fabrication exports include raised marker geometry in `.STL`, `<g id="layer-markers">` in `.SVG`, and marker metadata in Job Sheet `.JSON`.
 
 ## Task Plan
-- [ ] `TASK-028` (`be`): [`TASK-028-be-poi-markers-and-orders-api.md`](../../../govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md)
-- [ ] `TASK-029` (`fe`): [`TASK-029-fe-poi-markers-and-admin-ui.md`](../../../govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md)
+- [x] `TASK-028` (`be`): [`TASK-028-be-poi-markers-and-orders-api.md`](../../../govern/done/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md)
+- [x] `TASK-029` (`fe`): [`TASK-029-fe-poi-markers-and-admin-ui.md`](../../../govern/done/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md)

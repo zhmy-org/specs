@@ -2,10 +2,11 @@
 id: EPIC-008
 type: epic
 title: Custom POI Icon Markers & Protected Admin Portal
-status: ready
+status: archived
 signals:
   - SIG-007
   - SIG-008
+  - SIG-027
 domains:
   - map-studio
   - admin-auth
@@ -39,9 +40,9 @@ Deliver two high-value capabilities across `be` and `fe`:
 
 | Iteration | Demo / Review Goal | Stories | Status | Depends On |
 |---|---|---|---|---|
-| **Iteration 1** | 3D-printable POI markers (2D map placement, 3D preview, STL/SVG/JSON export) + Order persistence & protected Admin Portal with 1-click exports | `STORY-014`, `STORY-015` | `ready` | `EPIC-007` |
+| **Iteration 1** | 3D-printable POI markers (negative glue-in sockets + `Pins STL` + 2D/3D placement), X2D-aligned & custom `1–8 × 1–8` plate sizes, non-bridge STL grounding + Print Check, Order persistence & protected Admin Portal | `STORY-014`, `STORY-015` | `done` | `EPIC-007` |
 | **Iteration 2** | *Catalog & pricing editor, payment gateway integration (`SIG-021`), buyer order history (`SIG-013`), and remote `job-prep-service` monitoring* | `TBD` | `draft` | Iteration 1 review |
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-007`](../../../govern/active/EPIC-008-iter-1-markers-and-admin-ui/GOV-007-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-007`](../../../govern/done/EPIC-008-iter-1-markers-and-admin-ui/GOV-007-gate.md)
+- Evolve: [`EVO-004`](../../../evolve/active/EVO-004-poi-markers-admin-portal-and-printability.md)

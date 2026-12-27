@@ -2,7 +2,7 @@
 id: STORY-015
 type: story
 title: Order persistence, Admin Portal UI & 1-click fabrication exports
-status: ready
+status: archived
 signals:
   - SIG-008
 epic: EPIC-008
@@ -42,5 +42,5 @@ date: 2026-12-27
 4. `fe` `AdminPortal` (accessible to `ADMIN` / `OPERATOR` via Header toggle or `/admin`) displays workshop status, filterable/searchable orders, audited status history, transition buttons, and 1-click `.STL` / `16-bit .PNG` / `.SVG` / `.JSON` downloads (plus inline Admin Export strip on `Preview3D` for staff only).
 
 ## Task Plan
-- [ ] `TASK-028` (`be`): [`TASK-028-be-poi-markers-and-orders-api.md`](../../../govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md)
-- [ ] `TASK-029` (`fe`): [`TASK-029-fe-poi-markers-and-admin-ui.md`](../../../govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md)
+- [x] `TASK-028` (`be`): [`TASK-028-be-poi-markers-and-orders-api.md`](../../../govern/done/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md)
+- [x] `TASK-029` (`fe`): [`TASK-029-fe-poi-markers-and-admin-ui.md`](../../../govern/done/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md)

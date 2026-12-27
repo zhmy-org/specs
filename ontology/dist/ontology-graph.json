@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
   "ontology_name": "zhmy-workshop-unity-spec-ontology",
-  "generated_at": "2026-12-27T06:59:14.204Z",
+  "generated_at": "2026-12-27T12:00:07.712Z",
   "health": {
     "valid": true,
     "error_count": 0,
     "warning_count": 0,
-    "total_nodes": 190,
-    "total_edges": 373,
+    "total_nodes": 186,
+    "total_edges": 343,
     "counts_by_tier": {
       "modeled": 136,
-      "learned": 45,
-      "delta": 9
+      "learned": 46,
+      "delta": 4
     },
     "counts_by_type": {
       "Domain": 5,
@@ -25,17 +25,15 @@
       "ADR": 3,
       "UserJourney": 7,
       "Signal": 42,
-      "Evolve": 3,
-      "Epic": 5,
-      "Story": 2,
-      "Task": 2
+      "Evolve": 4,
+      "Epic": 4
     },
     "metrics": {
       "functional_req_coverage_pct": 71,
       "live_req_coverage_pct": 71,
       "journey_e2e_coverage_pct": 100,
       "contract_lineage_pct": 100,
-      "open_learned_signals": 25
+      "open_learned_signals": 24
     },
     "unverified_requirements": [
       {
@@ -142,9 +140,6 @@
         "SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend",
         "SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles"
       ],
-      "Domain:job-prep-and-fabrication": [
-        "SIG-027: Align inner frame dimensions with Bambu Lab 25x25 cm printing plate"
-      ],
       "Domain:admin-auth": [
         "SIG-041: Add forgot-password and email reset-password flow for registered users"
       ]
@@ -169,11 +164,6 @@
         "severity": "actionable",
         "category": "learned-knowledge-hotspot",
         "message": "Domain:map-studio has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-018: Sports pitches from OpenStreetMap are not shown on the city map | SIG-019: Large public parking lots with lanes are not shown on the city map | SIG-020: Separate relief height and city objects height into distinct options | SIG-023: Remove DEM+OSM words from the 3D map model view | SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation) | SIG-025: Movement hint (right click for rotation) should not cover the 3D model | SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend | SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles)"
-      },
-      {
-        "severity": "actionable",
-        "category": "learned-knowledge-hotspot",
-        "message": "Domain:job-prep-and-fabrication has 1 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-027: Align inner frame dimensions with Bambu Lab 25x25 cm printing plate)"
       },
       {
         "severity": "actionable",
@@ -244,8 +234,8 @@
       "knowledge_tier": "modeled",
       "name": "Order Management & Fulfillment",
       "slug": "order-management",
-      "status": "planned",
-      "certification": "draft",
+      "status": "live",
+      "certification": "certified",
       "owner": "@zhy1co",
       "description": "Authoritative order ledger, audited order lifecycle state machine, buyer tracking, and dispatch to fabrication prep.",
       "docs": {
@@ -2171,18 +2161,6 @@
       "source": "work/signals/active/SIG-026-rename-one-material-option-to-one-color.md"
     },
     {
-      "id": "Signal:SIG-027",
-      "code": "SIG-027",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Align inner frame dimensions with Bambu Lab 25x25 cm printing plate",
-      "signal_type": "workshop-issue",
-      "status": "enriched",
-      "domain": "Domain:job-prep-and-fabrication",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-027-frame-dimensions-bambu-lab-25x25-plate.md"
-    },
-    {
       "id": "Signal:SIG-029",
       "code": "SIG-029",
       "type": "Signal",
@@ -2351,6 +2329,18 @@
       "source": "work/signals/done/SIG-008-build-admin-ui.md"
     },
     {
+      "id": "Signal:SIG-027",
+      "code": "SIG-027",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Align inner frame dimensions with Bambu Lab 25x25 cm printing plate",
+      "signal_type": "workshop-issue",
+      "status": "done",
+      "domain": "Domain:job-prep-and-fabrication",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-027-frame-dimensions-bambu-lab-25x25-plate.md"
+    },
+    {
       "id": "Signal:SIG-028",
       "code": "SIG-028",
       "type": "Signal",
@@ -2489,6 +2479,16 @@
       "source": "work/evolve/active/EVO-003-protected-backend-and-map-hardening.md"
     },
     {
+      "id": "Evolve:EVO-004",
+      "code": "EVO-004",
+      "type": "Evolve",
+      "knowledge_tier": "learned",
+      "name": "POI Markers, Glue-In Pin Sockets, X2D Frame Sizes, Printability Check & Admin Portal",
+      "status": "observing",
+      "epic": "EPIC-008",
+      "source": "work/evolve/active/EVO-004-poi-markers-admin-portal-and-printability.md"
+    },
+    {
       "id": "Epic:EPIC-001",
       "code": "EPIC-001",
       "type": "Epic",
@@ -2523,53 +2523,6 @@
       "name": "Remote Job Preparation Service & Printer/CNC Pipeline",
       "status": "draft",
       "source": "work/explore/active/EPIC-004-remote-job-prep-and-cnc-printer-pipeline/epic.md"
-    },
-    {
-      "id": "Epic:EPIC-008",
-      "code": "EPIC-008",
-      "type": "Epic",
-      "knowledge_tier": "delta",
-      "name": "Custom POI Icon Markers & Protected Admin Portal",
-      "status": "ready",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "id": "Story:STORY-014",
-      "code": "STORY-014",
-      "type": "Story",
-      "knowledge_tier": "delta",
-      "name": "Custom predefined 3D-printable POI icon markers",
-      "status": "ready",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "id": "Story:STORY-015",
-      "code": "STORY-015",
-      "type": "Story",
-      "knowledge_tier": "delta",
-      "name": "Order persistence, Admin Portal UI & 1-click fabrication exports",
-      "status": "ready",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "id": "Task:TASK-028",
-      "code": "TASK-028",
-      "type": "Task",
-      "knowledge_tier": "delta",
-      "name": "Add POI icon marker geometry/exports and order persistence + admin REST API in be",
-      "state": "implementing",
-      "repo": "Repo:be",
-      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md"
-    },
-    {
-      "id": "Task:TASK-029",
-      "code": "TASK-029",
-      "type": "Task",
-      "knowledge_tier": "delta",
-      "name": "Add POI icon marker placement/preview, order checkout & protected Admin Portal UI in fe",
-      "state": "implementing",
-      "repo": "Repo:fe",
-      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md"
     }
   ],
   "edges": [
@@ -4410,12 +4363,6 @@
       "source": "work/signals/active/SIG-026-rename-one-material-option-to-one-color.md"
     },
     {
-      "from": "Signal:SIG-027",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:job-prep-and-fabrication",
-      "source": "work/signals/active/SIG-027-frame-dimensions-bambu-lab-25x25-plate.md"
-    },
-    {
       "from": "Signal:SIG-029",
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:map-studio",
@@ -4498,6 +4445,12 @@
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:admin-auth",
       "source": "work/signals/done/SIG-008-build-admin-ui.md"
+    },
+    {
+      "from": "Signal:SIG-027",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:job-prep-and-fabrication",
+      "source": "work/signals/done/SIG-027-frame-dimensions-bambu-lab-25x25-plate.md"
     },
     {
       "from": "Signal:SIG-028",
@@ -4630,186 +4583,6 @@
       "type": "TARGETS_REPO",
       "to": "Repo:deploy",
       "source": "work/explore/active/EPIC-004-remote-job-prep-and-cnc-printer-pipeline/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "MOTIVATED_BY_SIGNAL",
-      "to": "Signal:SIG-007",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "MOTIVATED_BY_SIGNAL",
-      "to": "Signal:SIG-008",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:admin-auth",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:order-management",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "TARGETS_REPO",
-      "to": "Repo:be",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "TARGETS_REPO",
-      "to": "Repo:fe",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-001",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-002",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-003",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-004",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Epic:EPIC-008",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-005",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/epic.md"
-    },
-    {
-      "from": "Story:STORY-014",
-      "type": "MOTIVATED_BY_SIGNAL",
-      "to": "Signal:SIG-007",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "from": "Story:STORY-014",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "from": "Story:STORY-014",
-      "type": "TARGETS_REPO",
-      "to": "Repo:be",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "from": "Story:STORY-014",
-      "type": "TARGETS_REPO",
-      "to": "Repo:fe",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "from": "Story:STORY-014",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-001",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "from": "Story:STORY-014",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-002",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-014-custom-poi-icon-markers.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "MOTIVATED_BY_SIGNAL",
-      "to": "Signal:SIG-008",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:admin-auth",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:order-management",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "TARGETS_REPO",
-      "to": "Repo:be",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "TARGETS_REPO",
-      "to": "Repo:fe",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-002",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-003",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-004",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Story:STORY-015",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-005",
-      "source": "work/explore/active/EPIC-008-poi-markers-and-admin-portal/STORY-015-admin-portal-orders-and-fabrication-exports.md"
-    },
-    {
-      "from": "Task:TASK-028",
-      "type": "EXECUTED_IN_REPO",
-      "to": "Repo:be",
-      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-028-be-poi-markers-and-orders-api.md"
-    },
-    {
-      "from": "Task:TASK-029",
-      "type": "EXECUTED_IN_REPO",
-      "to": "Repo:fe",
-      "source": "work/govern/active/EPIC-008-iter-1-markers-and-admin-ui/TASK-029-fe-poi-markers-and-admin-ui.md"
     }
   ]
 }
