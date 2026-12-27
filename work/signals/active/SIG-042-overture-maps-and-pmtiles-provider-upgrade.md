@@ -1,6 +1,6 @@
 ---
 id: SIG-042
-title: Upgrade map feature provider from live Overpass to Overture Maps and self-hosted PMTiles
+title: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles
 type: idea
 status: enriched
 domain: map-studio

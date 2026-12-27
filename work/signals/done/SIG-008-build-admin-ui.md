@@ -2,12 +2,15 @@
 id: SIG-008
 title: Build Admin UI for workshop orders, fabrication files, and job monitoring
 type: idea
-status: enriched
+status: explored
 reported_by: "@zhy1co"
 date: 2026-12-24
 area: admin-portal
 domain: admin-auth
 actor: admin
+promoted_to:
+  - EPIC-008
+  - STORY-015
 ---
 
 # SIG-008: Build Admin UI for workshop orders, fabrication files, and job monitoring

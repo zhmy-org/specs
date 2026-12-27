@@ -2,12 +2,15 @@
 id: SIG-007
 title: Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest
 type: idea
-status: enriched
+status: explored
 reported_by: "@zhy1co"
 date: 2026-12-24
 area: 3d-maps
 domain: map-studio
 actor: buyer
+promoted_to:
+  - EPIC-008
+  - STORY-014
 ---
 
 # SIG-007: Add custom predefined icon markers (star, pin, home, heart) for homes and points of interest
