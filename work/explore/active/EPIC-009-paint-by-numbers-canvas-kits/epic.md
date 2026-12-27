@@ -1,5 +1,5 @@
 ---
-id: EPIC-008
+id: EPIC-009
 type: epic
 title: Custom Paint-by-Numbers Canvas Kits (xTool SVG & Refillable Acrylic Sets)
 status: scoped
@@ -28,7 +28,7 @@ owner: "@milicaglumicic-speedstep"
 date: 2026-12-27
 ---
 
-# EPIC-008: Custom Paint-by-Numbers Canvas Kits (xTool SVG & Refillable Acrylic Sets)
+# EPIC-009: Custom Paint-by-Numbers Canvas Kits (xTool SVG & Refillable Acrylic Sets)
 
 ## Goal
 Launch a new **žmi_radionica** craft line allowing buyers to upload a photo (or pick a curated Serbia design) and order a complete **Paint-by-Numbers canvas kit** (canvas + 1–2 brushes + numbered acrylic pots refilled from stocked big bottles). All conversion logic and **xTool-ready `.SVG`** files stay protected server-side (`ADR-003`), while buyers enjoy guided photo tips and an interactive preview.
@@ -70,8 +70,8 @@ Launch a new **žmi_radionica** craft line allowing buyers to upload a photo (or
 
 | Iteration | Demo / Review Goal | Stories | Status | Depends On |
 |---|---|---|---|---|
-| **Iteration 1** | Backend SVG/quantization engine + Storefront studio with Serbia presets, photo upload tips, preview & Admin xTool export | `STORY-014`, `STORY-015` | `scoped` | `EPIC-007` |
-| **Iteration 2** | Kit BOM/pricing, hybrid sourcing, Checkout & Admin fulfillment, private photo retention policy, physical xTool O1 Omni UV QA (`EVO-NNN`) | `STORY-016` | `draft` *(TBD)* | Iteration 1 review OK |
+| **Iteration 1** | Backend SVG/quantization engine + Storefront studio with Serbia presets, photo upload tips, preview & Admin xTool export | `STORY-016`, `STORY-017` | `scoped` | `EPIC-007` |
+| **Iteration 2** | Kit BOM/pricing, hybrid sourcing, Checkout & Admin fulfillment, private photo retention policy, physical xTool O1 Omni UV QA (`EVO-NNN`) | `STORY-018` | `draft` *(TBD)* | Iteration 1 review OK |
 
 ## Scope Boundaries
 ### In Scope

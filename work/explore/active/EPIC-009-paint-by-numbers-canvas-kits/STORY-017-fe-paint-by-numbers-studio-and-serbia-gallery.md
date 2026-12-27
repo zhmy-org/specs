@@ -1,11 +1,11 @@
 ---
-id: STORY-015
+id: STORY-017
 type: story
 title: Frontend Paint-by-Numbers Studio, photo upload tips & Serbia curated gallery
 status: scoped
 signals:
   - SIG-043
-epic: EPIC-008
+epic: EPIC-009
 iteration: 1
 tasks: []
 domains:
@@ -23,7 +23,7 @@ owner: "@milicaglumicic-speedstep"
 date: 2026-12-27
 ---
 
-# STORY-015: Frontend Paint-by-Numbers Studio, photo upload tips & Serbia curated gallery
+# STORY-017: Frontend Paint-by-Numbers Studio, photo upload tips & Serbia curated gallery
 
 ## Value Statement
 **As a** buyer, **I want** to upload a photo (with clear photo-quality tips) or pick a curated Serbia design, choose Beginner (`A4`, 12 colors) or Advanced (`30×40 cm`, 24 colors), pick Assembled vs. Rolled, and preview the final painting before ordering, **so that** I'm confident my kit will look great.

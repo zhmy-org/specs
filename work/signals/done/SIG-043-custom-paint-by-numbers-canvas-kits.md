@@ -8,7 +8,7 @@ actor: buyer
 reported_by: "@milicaglumicic-speedstep"
 date: 2026-12-27
 promoted_to:
-  - EPIC-008
+  - EPIC-009
 ---
 
 # SIG-043: Custom Paint-by-Numbers canvas kits (xTool SVG, refillable acrylic pots, Serbia presets)
@@ -36,4 +36,4 @@ Expand **žmi_radionica** with a new physical product line: **custom Paint-by-Nu
     3. Size/color pairing: keep `A4 + 12 colors` (Beginner) and `30×40 cm + 24 colors` (Advanced) paired so large canvases never look sparse or overly posterized and both fit natively on the `330 × 420 mm` O1 Omni bed.
 
 ## 3. Next Step
-- [x] Promoted to `02-explore/` — [`EPIC-008`](../../explore/active/EPIC-008-paint-by-numbers-canvas-kits/epic.md) (`STORY-014`, `STORY-015`, `STORY-016`)
+- [x] Promoted to `02-explore/` — [`EPIC-009`](../../explore/active/EPIC-009-paint-by-numbers-canvas-kits/epic.md) (`STORY-016`, `STORY-017`, `STORY-018`)

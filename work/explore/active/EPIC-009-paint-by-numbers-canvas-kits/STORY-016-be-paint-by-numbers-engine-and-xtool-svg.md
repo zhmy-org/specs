@@ -1,11 +1,11 @@
 ---
-id: STORY-014
+id: STORY-016
 type: story
 title: Backend Paint-by-Numbers vectorization engine, master bottle palette & xTool SVG export
 status: scoped
 signals:
   - SIG-043
-epic: EPIC-008
+epic: EPIC-009
 iteration: 1
 tasks: []
 domains:
@@ -24,7 +24,7 @@ owner: "@milicaglumicic-speedstep"
 date: 2026-12-27
 ---
 
-# STORY-014: Backend Paint-by-Numbers vectorization engine, master bottle palette & xTool SVG export
+# STORY-016: Backend Paint-by-Numbers vectorization engine, master bottle palette & xTool SVG export
 
 ## Value Statement
 **As a** workshop operator, **I want** a server-side conversion pipeline that maps customer photos and fixed Serbia designs to our stocked 48-bottle Royal Talens Amsterdam master palette, merges tiny 1–2 mm specks, and exports xTool O1 Omni UV-ready `.SVG` + bottle refill pick-lists, **so that** every canvas prints cleanly in 1 pass and pots can be refilled directly with zero hand-mixing.

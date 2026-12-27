@@ -1,11 +1,11 @@
 ---
-id: STORY-016
+id: STORY-018
 type: story
 title: Kit BOM, order fulfillment, customer photo privacy retention & physical xTool QA
 status: draft
 signals:
   - SIG-043
-epic: EPIC-008
+epic: EPIC-009
 iteration: 2
 tasks: []
 domains:
@@ -26,7 +26,7 @@ owner: "@milicaglumicic-speedstep"
 date: 2026-12-27
 ---
 
-# STORY-016: Kit BOM, order fulfillment, customer photo privacy retention & physical xTool QA
+# STORY-018: Kit BOM, order fulfillment, customer photo privacy retention & physical xTool QA
 
 ## Value Statement
 **As a** workshop operator, **I want** kit pricing/BOM, private photo retention policies, Admin xTool downloads, and physical test-plot QA documented and verified, **so that** every shipped Paint-by-Numbers kit is profitable, legally compliant, and physically crisp.
