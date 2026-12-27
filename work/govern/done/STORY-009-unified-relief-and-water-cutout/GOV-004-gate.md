@@ -1,11 +1,11 @@
 ---
 id: GOV-004
 title: Unified Elevation + City Layers, Natural Painted Colors & Water Cutouts
-status: in-review
+status: done
 epic: EPIC-005
 stories:
   - STORY-009
-tasks:
+task_ids:
   - TASK-023
 signals:
   - SIG-004
@@ -25,5 +25,5 @@ date: 2026-12-23
 
 ## Verification Checklist
 - [x] `npm run build` (`tsc --noEmit && vite build`) passes cleanly
-- [ ] Live Playwright MCP verification on **Tara** (elevation + rivers/greenery + natural colors) and **Bela Crkva** (elevation + buildings + water cutout)
-- [ ] PRs opened into `dev` for both `fe` and `specs`
+- [x] Live Playwright MCP verification on **Tara** (elevation + rivers/greenery + natural colors) and **Bela Crkva** (elevation + buildings + water cutout)
+- [x] PRs merged into `dev` (`fe` PR #4 `78e5eec`)

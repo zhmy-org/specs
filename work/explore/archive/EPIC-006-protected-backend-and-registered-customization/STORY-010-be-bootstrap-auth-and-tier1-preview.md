@@ -2,7 +2,7 @@
 id: STORY-010
 type: story
 title: Backend bootstrap, unified auth/RBAC, server-side map engine & Tier 1 preview API
-status: ready
+status: done
 signals:
   - SIG-006
 epic: EPIC-006
@@ -41,8 +41,8 @@ date: 2026-12-24
 5. `POST /api/v1/admin/maps/export` requires `ADMIN` or `OPERATOR` (`403` for `CUSTOMER`, `401` for guests) and returns full-resolution watertight `.STL`, `16-bit .PNG`, `.SVG`, or `.JSON`.
 
 ## Task Plan (Handed off to Govern)
-- [ ] `TASK-024` (`be`): [`TASK-024-be-bootstrap-auth-preview.md`](../../../govern/active/EPIC-006-iter-1-protected-backend/TASK-024-be-bootstrap-auth-preview.md)
+- [x] `TASK-024` (`be`): [`TASK-024-be-bootstrap-auth-preview.md`](../../../govern/done/EPIC-006-iter-1-protected-backend/TASK-024-be-bootstrap-auth-preview.md)
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-005`](../../../govern/active/EPIC-006-iter-1-protected-backend/GOV-005-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-005`](../../../govern/done/EPIC-006-iter-1-protected-backend/GOV-005-gate.md)
+- Evolve: [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)

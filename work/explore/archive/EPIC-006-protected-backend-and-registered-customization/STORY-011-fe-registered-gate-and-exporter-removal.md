@@ -2,7 +2,7 @@
 id: STORY-011
 type: story
 title: Frontend registered-user customization gate, Tier 1 preview & exporter removal
-status: ready
+status: done
 signals:
   - SIG-006
 epic: EPIC-006
@@ -40,8 +40,8 @@ date: 2026-12-24
 5. `npm run build` (`tsc --noEmit && vite build`) passes cleanly and bilingual `SR`/`EN` responsive UI works on desktop and mobile.
 
 ## Task Plan (Handed off to Govern)
-- [ ] `TASK-025` (`fe`): [`TASK-025-fe-registered-gate-and-preview.md`](../../../govern/active/EPIC-006-iter-1-protected-backend/TASK-025-fe-registered-gate-and-preview.md)
+- [x] `TASK-025` (`fe`): [`TASK-025-fe-registered-gate-and-preview.md`](../../../govern/done/EPIC-006-iter-1-protected-backend/TASK-025-fe-registered-gate-and-preview.md)
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-005`](../../../govern/active/EPIC-006-iter-1-protected-backend/GOV-005-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-005`](../../../govern/done/EPIC-006-iter-1-protected-backend/GOV-005-gate.md)
+- Evolve: [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)

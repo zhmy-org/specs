@@ -39,7 +39,7 @@ repositories:
     github: zhmy-workshop/fe
     status: live
     stack: React 19, TypeScript 5.7, Vite 6, Three.js 0.172, Leaflet 1.9
-    role: Public bilingual Web Shop, live 3D/CNC Framed Map Studio, and planned Admin Portal UI.
+    role: Public bilingual Web Shop with guest showcase mode, registered-user gate for interactive 3D map customization, proxied place search, Tier 1 open-shell preview rendering, zero client-side fabrication exporters, and planned Admin Portal UI.
     implements_domains:
       - Domain:map-studio
       - Domain:web-shop
@@ -49,9 +49,9 @@ repositories:
   - id: Repo:be
     slug: be
     github: zhmy-workshop/be
-    status: planned
-    stack: Node.js 22, TypeScript, Fastify, PostgreSQL (Prisma), S3/MinIO
-    role: Core REST API for unified user/admin auth (CUSTOMER/OPERATOR/ADMIN), protected Tier 1 map preview engine, admin-only fabrication exports, catalog, order lifecycle state machine, future Meshy.ai orchestration, and job queue dispatch.
+    status: live
+    stack: Node.js 22+, TypeScript, Fastify 5, PostgreSQL (Prisma), Zod 4, Vitest 5
+    role: Private core REST API for unified user/admin auth (CUSTOMER/OPERATOR/ADMIN), protected Tier 1 Marching Squares map preview engine, cached Nominatim search proxy, admin-only fabrication exports, catalog, order lifecycle state machine, future Meshy.ai orchestration, and job queue dispatch.
     implements_domains:
       - Domain:map-studio
       - Domain:web-shop

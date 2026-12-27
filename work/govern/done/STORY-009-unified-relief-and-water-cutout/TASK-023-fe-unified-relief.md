@@ -2,7 +2,7 @@
 id: TASK-023
 type: task
 title: Implement unified DEM+OSM layers, natural colors, and watertight water cutout
-status: in-review
+status: done
 story: STORY-009
 epic: EPIC-005
 domain: map-studio

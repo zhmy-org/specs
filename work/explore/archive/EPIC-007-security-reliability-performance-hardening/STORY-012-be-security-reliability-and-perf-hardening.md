@@ -2,7 +2,7 @@
 id: STORY-012
 type: story
 title: Backend security, reliability, privacy proxy & performance hardening
-status: ready
+status: done
 signals:
   - SIG-030
   - SIG-031
@@ -47,8 +47,8 @@ date: 2026-12-25
 6. Vitest timeout (`15000 ms`) and Node 22 `$scrypt$` / Node 24+ `$argon2id$` assertions pass reliably.
 
 ## Task Plan (Handed off to Govern)
-- [ ] `TASK-026` (`be`): [`TASK-026-be-hardening.md`](../../../govern/active/EPIC-007-iter-1-hardening/TASK-026-be-hardening.md)
+- [x] `TASK-026` (`be`): [`TASK-026-be-hardening.md`](../../../govern/done/EPIC-007-iter-1-hardening/TASK-026-be-hardening.md)
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-006`](../../../govern/active/EPIC-007-iter-1-hardening/GOV-006-gate.md)
-- Evolve: _TBD (`EVO-NNN`)_
+- Govern: [`GOV-006`](../../../govern/done/EPIC-007-iter-1-hardening/GOV-006-gate.md)
+- Evolve: [`EVO-003`](../../../evolve/active/EVO-003-protected-backend-and-map-hardening.md)

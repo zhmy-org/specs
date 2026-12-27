@@ -31,8 +31,8 @@ domains:
   - id: Domain:admin-auth
     slug: admin-auth
     name: Admin Login & RBAC
-    status: planned
-    certification: draft
+    status: live
+    certification: certified
     owner: "@zhy1co"
     description: Human staff authentication (ADMIN / OPERATOR RBAC) and scoped machine ServiceTokens for remote workshop workers.
     docs:

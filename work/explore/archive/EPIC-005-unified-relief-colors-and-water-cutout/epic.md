@@ -2,7 +2,7 @@
 id: EPIC-005
 type: epic
 title: Unified Elevation + City Layers, Natural Painted Colors & Water Cutouts
-status: ready
+status: done
 signals:
   - SIG-004
   - SIG-005
@@ -32,12 +32,12 @@ Unify Terrain DEM elevation and OpenStreetMap city features into a single compos
 
 | Iteration | Demo / Review Goal | Stories | Status | Depends On |
 |---|---|---|---|---|
-| **Iteration 1** | Unified Option A layer builder, natural vertex painting, expanded greenery tags, and watertight water cutout + glossy backing preview | `STORY-009` (`TASK-023`) | `ready` | — |
+| **Iteration 1** | Unified Option A layer builder, natural vertex painting, expanded greenery tags, and watertight water cutout + glossy backing preview | `STORY-009` (`TASK-023`) | `done` | — |
 | **Iteration 2** | *TBD — AMS filament-swap height-band legend & per-layer CNC depth offsets after physical test prints* | `TBD` | `draft` | Iteration 1 review |
 
 ### STORY-009: Unified Map Layers, Natural Colors & Water Through-Hole Cutout
 - [x] `TASK-023` (`fe`): Implement `buildUnifiedMapMeshes`, parallel DEM+OSM fetching, Option A layer toggles, `ColorStyle` (`natural` | `material`), expanded OSM greenery tags (`orchard`, `allotments`, `vineyard`, `garden`, `pitch`, `scrub`, `grassland`), watertight water through-hole cutout + glossy preview backing sheet, and `#water-cutout` SVG export.
 
 ## Linked Governance & Outcomes
-- Govern: [`GOV-004`](../../../govern/active/STORY-009-unified-relief-and-water-cutout/GOV-004-gate.md)
+- Govern: [`GOV-004`](../../../govern/done/STORY-009-unified-relief-and-water-cutout/GOV-004-gate.md)
 - Evolve: [`EVO-001`](../../../evolve/active/EVO-001-map-studio-v1.md)
