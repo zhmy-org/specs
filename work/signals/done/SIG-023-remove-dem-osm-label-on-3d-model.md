@@ -2,7 +2,7 @@
 id: SIG-023
 title: Remove DEM+OSM words from the 3D map model view
 type: problem
-status: enriched
+status: done
 domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
@@ -23,4 +23,4 @@ From hands-on app feedback (`fe`): Remove the `DEM + OSM` / technical data-sourc
   - On latest `fe` (`3d6f978`), `fe/src/components/Preview3D.tsx` still renders `<span className="source-pill">{stats.sourceLabel}</span>` inside `.viewport-overlay-bottom` over the Three.js canvas using `Tier1PreviewResponse.stats.sourceLabel` returned from `be` (e.g., `Realni reljef (server)` / `DEM + OSM` / `Demo pregled`).
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Delivered directly on `fe` (`aac1678`) — removed the `DEM + OSM` source pill overlay from the 3D preview viewport.

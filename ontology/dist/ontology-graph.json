@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "ontology_name": "zhmy-workshop-unity-spec-ontology",
-  "generated_at": "2026-12-27T16:30:18.338Z",
+  "generated_at": "2026-12-28T17:25:26.812Z",
   "health": {
     "valid": true,
     "error_count": 0,
     "warning_count": 0,
-    "total_nodes": 192,
-    "total_edges": 374,
+    "total_nodes": 193,
+    "total_edges": 375,
     "counts_by_tier": {
       "modeled": 136,
-      "learned": 46,
+      "learned": 47,
       "delta": 10
     },
     "counts_by_type": {
@@ -24,7 +24,7 @@
       "TestCase": 33,
       "ADR": 3,
       "UserJourney": 7,
-      "Signal": 42,
+      "Signal": 43,
       "Evolve": 4,
       "Epic": 5,
       "Story": 3,
@@ -35,7 +35,7 @@
       "live_req_coverage_pct": 71,
       "journey_e2e_coverage_pct": 100,
       "contract_lineage_pct": 100,
-      "open_learned_signals": 24
+      "open_learned_signals": 18
     },
     "unverified_requirements": [
       {
@@ -123,7 +123,8 @@
         "SIG-021: Missing payment mock step after clicking \"Naruči\"",
         "SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010)",
         "SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders",
-        "SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal)"
+        "SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal)",
+        "SIG-044: Deploy frontend and backend on Firebase Hosting and Google Cloud Run"
       ],
       "Domain:order-management": [
         "SIG-013: Show user order list with status and option to pay again if declined",
@@ -132,15 +133,8 @@
       "Domain:map-studio": [
         "SIG-016: Add address field to color a specific house/building on the map",
         "SIG-017: Add button to manually select a building/object when address is not found",
-        "SIG-018: Sports pitches from OpenStreetMap are not shown on the city map",
-        "SIG-019: Large public parking lots with lanes are not shown on the city map",
         "SIG-020: Separate relief height and city objects height into distinct options",
-        "SIG-023: Remove DEM+OSM words from the 3D map model view",
-        "SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation)",
-        "SIG-025: Movement hint (right click for rotation) should not cover the 3D model",
-        "SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option",
-        "SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend",
-        "SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles"
+        "SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend"
       ],
       "Domain:admin-auth": [
         "SIG-041: Add forgot-password and email reset-password flow for registered users"
@@ -155,7 +149,7 @@
       {
         "severity": "actionable",
         "category": "learned-knowledge-hotspot",
-        "message": "Domain:web-shop has 10 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking \"Naruči\" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal))"
+        "message": "Domain:web-shop has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking \"Naruči\" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal) | SIG-044: Deploy frontend and backend on Firebase Hosting and Google Cloud Run)"
       },
       {
         "severity": "actionable",
@@ -165,7 +159,7 @@
       {
         "severity": "actionable",
         "category": "learned-knowledge-hotspot",
-        "message": "Domain:map-studio has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-018: Sports pitches from OpenStreetMap are not shown on the city map | SIG-019: Large public parking lots with lanes are not shown on the city map | SIG-020: Separate relief height and city objects height into distinct options | SIG-023: Remove DEM+OSM words from the 3D map model view | SIG-024: Remove technical stats strip below map preview (dimensions, triangles, elevation) | SIG-025: Movement hint (right click for rotation) should not cover the 3D model | SIG-026: Rename \"material\" label to \"color\" for natural colors vs. one color option | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend | SIG-042: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles)"
+        "message": "Domain:map-studio has 4 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-020: Separate relief height and city objects height into distinct options | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend)"
       },
       {
         "severity": "actionable",
@@ -2055,30 +2049,6 @@
       "source": "work/signals/active/SIG-017-manual-building-selection-fallback.md"
     },
     {
-      "id": "Signal:SIG-018",
-      "code": "SIG-018",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Sports pitches from OpenStreetMap are not shown on the city map",
-      "signal_type": "problem",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-018-city-map-missing-sports-pitches.md"
-    },
-    {
-      "id": "Signal:SIG-019",
-      "code": "SIG-019",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Large public parking lots with lanes are not shown on the city map",
-      "signal_type": "problem",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-019-city-map-missing-large-public-parking-lots.md"
-    },
-    {
       "id": "Signal:SIG-020",
       "code": "SIG-020",
       "type": "Signal",
@@ -2113,54 +2083,6 @@
       "domain": "Domain:order-management",
       "reported_by": "@milicaglumicic-speedstep",
       "source": "work/signals/active/SIG-022-order-details-3d-model-snapshot.md"
-    },
-    {
-      "id": "Signal:SIG-023",
-      "code": "SIG-023",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Remove DEM+OSM words from the 3D map model view",
-      "signal_type": "problem",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-023-remove-dem-osm-label-on-3d-model.md"
-    },
-    {
-      "id": "Signal:SIG-024",
-      "code": "SIG-024",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Remove technical stats strip below map preview (dimensions, triangles, elevation)",
-      "signal_type": "problem",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-024-remove-technical-stats-strip-below-preview.md"
-    },
-    {
-      "id": "Signal:SIG-025",
-      "code": "SIG-025",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Movement hint (right click for rotation) should not cover the 3D model",
-      "signal_type": "problem",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-025-movement-hint-should-not-cover-3d-model.md"
-    },
-    {
-      "id": "Signal:SIG-026",
-      "code": "SIG-026",
-      "type": "Signal",
-      "knowledge_tier": "learned",
-      "name": "Rename \"material\" label to \"color\" for natural colors vs. one color option",
-      "signal_type": "problem",
-      "status": "enriched",
-      "domain": "Domain:map-studio",
-      "reported_by": "@milicaglumicic-speedstep",
-      "source": "work/signals/active/SIG-026-rename-one-material-option-to-one-color.md"
     },
     {
       "id": "Signal:SIG-029",
@@ -2223,16 +2145,16 @@
       "source": "work/signals/active/SIG-041-forgot-and-reset-password-flow.md"
     },
     {
-      "id": "Signal:SIG-042",
-      "code": "SIG-042",
+      "id": "Signal:SIG-044",
+      "code": "SIG-044",
       "type": "Signal",
       "knowledge_tier": "learned",
-      "name": "Replace live Overpass map provider with Overture Maps and self-hosted PMTiles",
+      "name": "Deploy frontend and backend on Firebase Hosting and Google Cloud Run",
       "signal_type": "idea",
       "status": "enriched",
-      "domain": "Domain:map-studio",
+      "domain": "Domain:web-shop",
       "reported_by": "@zhy1co",
-      "source": "work/signals/active/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
+      "source": "work/signals/active/SIG-044-firebase-hosting-and-cloud-run-deployment.md"
     },
     {
       "id": "Signal:SIG-001",
@@ -2329,6 +2251,78 @@
       "domain": "Domain:admin-auth",
       "reported_by": "@zhy1co",
       "source": "work/signals/done/SIG-008-build-admin-ui.md"
+    },
+    {
+      "id": "Signal:SIG-018",
+      "code": "SIG-018",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Sports pitches from OpenStreetMap are not shown on the city map",
+      "signal_type": "problem",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-018-city-map-missing-sports-pitches.md"
+    },
+    {
+      "id": "Signal:SIG-019",
+      "code": "SIG-019",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Large public parking lots with lanes are not shown on the city map",
+      "signal_type": "problem",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-019-city-map-missing-large-public-parking-lots.md"
+    },
+    {
+      "id": "Signal:SIG-023",
+      "code": "SIG-023",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Remove DEM+OSM words from the 3D map model view",
+      "signal_type": "problem",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-023-remove-dem-osm-label-on-3d-model.md"
+    },
+    {
+      "id": "Signal:SIG-024",
+      "code": "SIG-024",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Remove technical stats strip below map preview (dimensions, triangles, elevation)",
+      "signal_type": "problem",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-024-remove-technical-stats-strip-below-preview.md"
+    },
+    {
+      "id": "Signal:SIG-025",
+      "code": "SIG-025",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Movement hint (right click for rotation) should not cover the 3D model",
+      "signal_type": "problem",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-025-movement-hint-should-not-cover-3d-model.md"
+    },
+    {
+      "id": "Signal:SIG-026",
+      "code": "SIG-026",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Rename \"material\" label to \"color\" for natural colors vs. one color option",
+      "signal_type": "problem",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@milicaglumicic-speedstep",
+      "source": "work/signals/done/SIG-026-rename-one-material-option-to-one-color.md"
     },
     {
       "id": "Signal:SIG-027",
@@ -2449,6 +2443,18 @@
       "domain": "Domain:map-studio",
       "reported_by": "@milicaglumicic-speedstep",
       "source": "work/signals/done/SIG-037-add-http-compression-cache-quantization-and-preset-previews.md"
+    },
+    {
+      "id": "Signal:SIG-042",
+      "code": "SIG-042",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Replace live Overpass map provider with Overture Maps and self-hosted PMTiles",
+      "signal_type": "idea",
+      "status": "done",
+      "domain": "Domain:map-studio",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
     },
     {
       "id": "Evolve:EVO-001",
@@ -4367,18 +4373,6 @@
       "source": "work/signals/active/SIG-017-manual-building-selection-fallback.md"
     },
     {
-      "from": "Signal:SIG-018",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-018-city-map-missing-sports-pitches.md"
-    },
-    {
-      "from": "Signal:SIG-019",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-019-city-map-missing-large-public-parking-lots.md"
-    },
-    {
       "from": "Signal:SIG-020",
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:map-studio",
@@ -4395,30 +4389,6 @@
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:order-management",
       "source": "work/signals/active/SIG-022-order-details-3d-model-snapshot.md"
-    },
-    {
-      "from": "Signal:SIG-023",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-023-remove-dem-osm-label-on-3d-model.md"
-    },
-    {
-      "from": "Signal:SIG-024",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-024-remove-technical-stats-strip-below-preview.md"
-    },
-    {
-      "from": "Signal:SIG-025",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-025-movement-hint-should-not-cover-3d-model.md"
-    },
-    {
-      "from": "Signal:SIG-026",
-      "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-026-rename-one-material-option-to-one-color.md"
     },
     {
       "from": "Signal:SIG-029",
@@ -4451,10 +4421,10 @@
       "source": "work/signals/active/SIG-041-forgot-and-reset-password-flow.md"
     },
     {
-      "from": "Signal:SIG-042",
+      "from": "Signal:SIG-044",
       "type": "OBSERVED_IN_DOMAIN",
-      "to": "Domain:map-studio",
-      "source": "work/signals/active/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
+      "to": "Domain:web-shop",
+      "source": "work/signals/active/SIG-044-firebase-hosting-and-cloud-run-deployment.md"
     },
     {
       "from": "Signal:SIG-001",
@@ -4503,6 +4473,42 @@
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:admin-auth",
       "source": "work/signals/done/SIG-008-build-admin-ui.md"
+    },
+    {
+      "from": "Signal:SIG-018",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-018-city-map-missing-sports-pitches.md"
+    },
+    {
+      "from": "Signal:SIG-019",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-019-city-map-missing-large-public-parking-lots.md"
+    },
+    {
+      "from": "Signal:SIG-023",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-023-remove-dem-osm-label-on-3d-model.md"
+    },
+    {
+      "from": "Signal:SIG-024",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-024-remove-technical-stats-strip-below-preview.md"
+    },
+    {
+      "from": "Signal:SIG-025",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-025-movement-hint-should-not-cover-3d-model.md"
+    },
+    {
+      "from": "Signal:SIG-026",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-026-rename-one-material-option-to-one-color.md"
     },
     {
       "from": "Signal:SIG-027",
@@ -4563,6 +4569,12 @@
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:map-studio",
       "source": "work/signals/done/SIG-037-add-http-compression-cache-quantization-and-preset-previews.md"
+    },
+    {
+      "from": "Signal:SIG-042",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:map-studio",
+      "source": "work/signals/done/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
     },
     {
       "from": "Epic:EPIC-001",
