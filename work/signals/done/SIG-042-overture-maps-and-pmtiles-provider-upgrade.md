@@ -2,7 +2,7 @@
 id: SIG-042
 title: Replace live Overpass map provider with Overture Maps and self-hosted PMTiles
 type: idea
-status: enriched
+status: done
 domain: map-studio
 actor: buyer
 reported_by: "@zhy1co"
@@ -28,4 +28,4 @@ Even after adding `relation["building"]`, `way["building:part"]`, `*_link` bridg
   - Measure coverage delta on Belgrade, Novi Sad, Bela Crkva, and Tara before migrating.
 
 ## 3. Next Step
-- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 3 — `STORY-021`)
+- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 3 — `STORY-021`) and delivered on `be` (`0071e87`..`2112739`) & `fe` (`37d93b2`) — Overture Maps `2026-12-16.0` PMTiles provider plus **Hybrid (`Overture + OSM`)** default provider with 4.5s-capped parallel Overpass enrichment, silent Overture fallback, 14+ calibrated layers, watertight 45° multi-plate `.3MF`, and 3-way staff toggle (`Overture+OSM` / `Overture` / `OSM`).

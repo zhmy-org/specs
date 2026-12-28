@@ -2,7 +2,7 @@
 id: SIG-026
 title: Rename "material" label to "color" for natural colors vs. one color option
 type: problem
-status: enriched
+status: done
 domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
@@ -24,4 +24,4 @@ From hands-on app feedback (`fe`): Where the app offers choosing between **natur
   - Separate companion signal to `SIG-004` (which describes the thematic natural color palette for water, city, greenery, and mountains).
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Delivered directly on `fe` (`e319e3e`, `44d5df1`) — renamed label to `Jedna boja` / `One Color` and expanded to a 1/2/3/4 filament color picker (`Prirodne boje` + greenery color).

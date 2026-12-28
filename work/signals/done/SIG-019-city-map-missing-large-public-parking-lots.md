@@ -2,7 +2,7 @@
 id: SIG-019
 title: Large public parking lots with lanes are not shown on the city map
 type: problem
-status: enriched
+status: done
 domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
@@ -24,4 +24,4 @@ From hands-on app feedback (`fe`): Large public parking lots with lanes (not jus
   - `fe/src/services/overpass.ts` currently does not query `amenity=parking` areas (and will need size/lane filtering during Explore so single parking spots are excluded).
 
 ## 3. Next Step
-- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 1 — `STORY-019`)
+- [x] Promoted to `02-explore/` (`EPIC-010`, Iteration 1 — `STORY-019`) and delivered on `be` (`2c8bce2`, `2112739`) & `fe` (`fea7625`) — large public parking lots (`+0.40 mm`, filtered to exclude single spots/underground/private) and service/parking lanes (`+0.85 mm`) are included in Hybrid `Overture + OSM`, 3D preview, and the dedicated `Details` `.3MF`/`.STL` part.
