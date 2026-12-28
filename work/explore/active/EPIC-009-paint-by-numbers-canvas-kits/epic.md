@@ -34,32 +34,31 @@ date: 2026-12-27
 Launch a new **žmi_radionica** craft line allowing buyers to upload a photo (or pick a curated Serbia design) and order a complete **Paint-by-Numbers canvas kit** (canvas + 1–2 brushes + numbered acrylic pots refilled from stocked big bottles). All conversion logic and **xTool-ready `.SVG`** files stay protected server-side (`ADR-003`), while buyers enjoy guided photo tips and an interactive preview.
 
 ## Key Product & Workshop Decisions
-1. **xTool Output Method (xTool O1 Omni Printer — Direct UV Flatbed):**
-   - Target hardware: **xTool O1 Omni Printer** (4-in-1 UV / UV-DTF / DTG / DTF flatbed, **`330 × 420 mm`** A3+ active print bed, **`150 mm+`** Z-axis vertical clearance, **Pixel-Scan™ ±0.2 mm** alignment, `720 × 1440 dpi`, controlled via **xTool Studio** importing `.SVG` / `.PNG` / `.PDF`).
-   - Instant-cure, waterproof UV ink prints directly onto both **pre-stretched wooden-framed canvases (Assembled)** and flat **Rolled** canvas panels — no pen-plotting or stick-font workaround needed, zero scorch marks or bleed.
-   - Output `.SVG` uses crisp light-grey outlines (`#B0B0B0`, `0.25–0.35 mm` stroke), clean sans-serif numbers (`#8A8A8A`), `#canvas-border`, and an optional toggleable `#tint-layer` (~12–14% pastel zone fill) that the operator can turn on/off in xTool Studio.
-2. **Zero-Mixing Paint Refill Model (48-Bottle Royal Talens Amsterdam Master Palette):**
-   - Workshop stocks a fixed **48-bottle master library** of **Royal Talens Amsterdam Standard Series** acrylics (official 3-digit codes, EN 71-3 / CE non-toxic, off-the-shelf in Serbian art shops: *Ars*, *Hijeroglif Art*, *NB Hobby & Art*, *Kengur*, *Artmie.rs* — `500 ml` for core high-use shades, `250 ml` / `120 ml` tubes for skin tones & accents).
-   - Quantizer selects **12** (Beginner) or **24** (Advanced) colors directly from the master bottle library using CIELAB perceptual distance + contrast-spread optimization (preferring opaque/semi-opaque paints over transparent ones when close) so staff simply **refill pots by Bottle ID with zero hand-mixing**.
-   - Multi-pot rule: auto-allocate `2 × 3 ml` pots in the refill pick-list when any single zone color exceeds `25%` of a `30 × 40 cm` canvas area.
-3. **Strictly Paired Tiers (Quality & Single-Pass Bed Fit Guarantee):**
-   - **Beginner:** `A4` (`210 × 297 mm`), **12 colors**, 1–2 brushes (e.g., #2 flat + #00 detail).
-   - **Advanced:** `30 × 40 cm` (`300 × 400 mm`), **24 colors**, 2 brushes *(fits natively in 1 pass on the `330 × 420 mm` xTool O1 Omni flatbed with `15 mm` margin all around; `40 × 50 cm` deferred to future multi-pass/diptych exploration)*.
-   - Keeping size and color count paired guarantees crisp, professional results (preventing large canvases from looking flat or posterized with only 12 colors).
-4. **Mounting Options:**
-   - **Assembled:** Stretched onto wooden frame (ready to hang; printable directly on the O1 Omni flatbed thanks to `150 mm+` Z-clearance).
-   - **Rolled:** Unframed canvas shipped in protective cardboard tube.
-5. **Curated Serbia Fixed Designs:**
-   - Pre-generated, tested kits ready to order with zero upload needed: **Belgrade — Kalemegdan**, **Ušće**, **Natureland Map of Serbia** (expandable catalog).
-6. **Upload Quality Tips (Shown in UI):**
-   - Small canvas (`A4`) best for **animals & flowers**; big canvas (`30×40 cm`) best for **portraits**.
-   - Main subject should fill **60–80%** of the frame.
-   - **Simplest background** possible for clean zones.
-   - Target resolution: **1500×2000 px up to 3000×4000 px**.
+1. **In-House Production (Internal Only — Hidden From Storefront Copy):**
+   - Internal UV flatbed hardware (`330 × 420 mm` active bed, `150 mm+` Z-clearance) prints waterproof light-grey outlines (`#B0B0B0`) and labels (`#8A8A8A`) directly onto **pre-stretched cotton canvases** (`250–280 g/m²`, back-stapled), with optional `14%` pastel zone tint (`#tint-layer`).
+   - Optional wooden outer display frames (birch / pine) are cut in-house, and pot organizer trays are produced in-house.
+   - **Customer-facing copy guardrail:** Never display machine models, fabrication tools (`CNC`, `3D printer`, `UV`, `PLA`, `Eco-Solvent`, `Latex`), or paint brand names (`Royal Talens`, `Amsterdam`) in buyer-facing storefront UI or public API responses. Generic customer wording such as *posudice*, *2 četkice (2 veličine)*, and *spoljašnji drveni ram* is used instead.
+2. **Zero-Mixing Paint Refill Model (Internal 48-Bottle Master Palette):**
+   - Workshop stocks a fixed **48-bottle master library** internally; the quantizer snaps directly to stocked bottle IDs using CIELAB perceptual distance + contrast spread so staff simply refill sealed `3 ml` pots with zero hand-mixing.
+   - Multi-pot rule: auto-allocate `2 × 3 ml` pots in the refill pick-list when any single color covers `>25%` of a `30 × 40 cm+` canvas.
+   - Storefront palette renders **visual top-down circular paint pots** (numbered, with `×2`/`×3` extra-pot badges), omitting color names, brand codes, and contrast readouts.
+3. **Canvas Formats & Decoupled Color Complexity:**
+   - **In-house (`1–3 business days`):** `21×30 cm (A4)` (`2,900 RSD`), `30×30 cm (Square)` (`3,500 RSD`), `30×40 cm (Standard)` (`3,900 RSD`), `Diptych 2× 30×40 cm` (`6,900 RSD`), `Triptych 3× 30×40 cm` (`9,800 RSD`). Multi-panel sets auto-slice into individual `300×400 mm` admin SVGs.
+   - **Made-to-order large single-piece (`2–4 business days`, `+1–2 days` partner lead time):** `40×50 cm` (`5,400 RSD`), `50×70 cm` (`6,900 RSD`) — printed matte cotton canvas, waterproof ink, **no protective varnish**.
+   - **Decoupled Complexity Dropdown:** `Express · 6 colors` (`~1–2 hrs`, `−400 RSD`), `Beginner · 12 colors` (`~3–5 hrs`, base), `Advanced · 24 colors` (`~8–14 hrs`, `+500 RSD`). Prices appear only in the final kit total.
+4. **Mounting, Orientation, Styles & Portrait Focus:**
+   - **Pre-stretched canvas only** (no rolled stapling margin). Buyers pick **`Bez rama`** (clean white museum-wrap edges) vs **`Sa drvenim ramom`** (wooden outer frame add-on) via dropdown/toggle synced with the live preview.
+   - **Interactive Crop Panning:** When a horizontal photo is switched to **`Uspravno`** (`Portrait`) or a narrower format, buyers drag the white crop frame directly on a thumbnail of the full photo (no slider) to choose the composition.
+   - **4 Art Styles:** `Prirodne boje` (default real colors), `Crno-belo / Grafit`, `Crtani stil`, `Umetnički / Ulje`.
+   - **Portrait-Focus Background Simplification (`Uprosti pozadinu`):** Samples 100% of palette slots from the central subject (3× face-core weight), gently accentuates dark facial features (eyes/brows/mouth) so faces remain recognizable even at **6 colors**, sweeps background speckles aggressively (`5.0×`), and pulls outer background smoothly onto `2–3` calm tones from the subject's own palette (zero oval halo seam).
+5. **Curated Serbia Fixed Designs (CC-Licensed Real Photos):**
+   - **Beograd — Kalemegdan**, **Beograd — Ušće**, and **Reljef Srbije** (real Wikimedia Commons CC photos with attribution).
+6. **Upload Quality Tips & Promo Rules:**
+   - Main subject fills **60–80%** of frame; resolution **1500×2000 px up to 3000×4000 px**; copy says *"Ubaci svoju fotografiju"*.
+   - **Promo & Delivery:** Free courier shipping over **`4,500 RSD`** (`400 RSD` standard), **`10%` bundle discount** on `2+` items, free **local pickup in Zemun / Novi Beograd**.
 7. **IP, Privacy & FinOps Guardrails (`ADR-003`, `SIG-038`):**
-   - Raw xTool `.SVG` stays strictly **Admin/Operator-only**; buyers receive flattened preview renders only.
-   - Uploaded customer photos stored privately with SHA-256 deduplication, strict type/size validation (`<= 15 MB`), per-account quota, and retention/purge policy.
-   - Buyers confirm they hold copyright/permission for uploaded images.
+   - Raw fabrication `.SVG` (and per-panel `panelSvgs[]`) stays strictly **Admin/Operator-only**; buyers receive flattened raster previews only (including 3-way Compare: `Originalna slika | Naslikano | Šablon sa brojevima`).
+   - Uploaded customer photos validated (`<= 15 MB`) with SHA-256 deduplication and buyer copyright confirmation.
 
 ## User Journeys & E2E Test Focus
 - `UJ-003` (`browse-and-checkout`): Buyer chooses a Serbia fixed design or uploads a photo, sees tips & resolution check, selects Beginner (`A4` / 12) or Advanced (`30×40` / 24), picks Assembled vs. Rolled, previews colored + numbered line-art, and checks out.
