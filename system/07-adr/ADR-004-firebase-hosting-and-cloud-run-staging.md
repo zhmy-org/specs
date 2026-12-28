@@ -27,6 +27,18 @@ We need a permanent same-origin HTTPS staging URL (`https://<project>.web.app`) 
    - Link the Firebase **Blaze** project to the billing account holding **Google AI Pro** monthly developer credits (\$10/mo, valid 12 months each, claimed via Google AI Studio / Google Developer Program) to absorb minor EU egress, Artifact Registry storage, or burst compute.
    - Enforce Cloud Run `--min-instances=0`, `--max-instances=2`, `--memory=2Gi`, `--cpu=1`, `--timeout=60`, and configure a **\$5 billing budget alert**.
 
+## Multi-Service Extensibility (Adding Future Workshop Services)
+Future services — e.g., **figurines** (`SIG-010`), **picture-frame printing**, **paint-by-numbers**, or dedicated CAM workers — plug into the same `https://<project>.web.app` origin under versioned prefixes (`/api/v1/<service>/**`) without extra domains or CORS setup:
+
+1. **Pattern A — BFF / Private Cloud Run behind `zhmy-be` *(default for authenticated or billed services)*:**
+   - Deploy each new domain/worker service to Cloud Run in `europe-west1` with `--no-allow-unauthenticated`.
+   - Proxy/orchestrate calls through `zhmy-be` so Auth/RBAC (`__session`), FinOps spend guardrails (`SIG-038`), and unified Orders/Cart stay centralized in one place.
+2. **Pattern B — Direct Firebase Hosting Prefix Rewrite *(for standalone, webhook, or streaming services)*:**
+   - Add `{ "source": "/api/v1/<service>/**", "run": { "serviceId": "zhmy-<service>", "region": "europe-west1" } }` **above** the catch-all `/api/**` rewrite in `fe/firebase.json` (Firebase evaluates rewrites first-match-wins).
+   - Zero DNS changes or cross-origin cookies required.
+3. **Reusable Cloud Run Deploy Pipeline:**
+   - `be/.github/workflows/deploy-cloud-run.yml` exposes `workflow_call` with parameterized inputs (`service_name`, `region`, `memory`, `cpu`, `max_instances`, `timeout`, `allow_unauthenticated`, `auth_store`, `cors_origin`) so every future service repo reuses the exact same Tier-1 FinOps deployment pipeline.
+
 ## Consequences
 
 ### Positive

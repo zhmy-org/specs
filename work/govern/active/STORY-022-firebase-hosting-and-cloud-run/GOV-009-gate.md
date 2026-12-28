@@ -27,6 +27,7 @@ date: 2026-12-28
 - **Same-origin rewrite + `__session` cookie:** Firebase Hosting strips all cookies except `__session` when rewriting to Cloud Run; using `SESSION_COOKIE_NAME=__session` + `Cache-Control: private, no-store` avoids cross-origin CORS cookies on mobile Safari/Chrome and prevents CDN caching of authenticated responses (see [`ADR-004`](../../../system/07-adr/ADR-004-firebase-hosting-and-cloud-run-staging.md)).
 - **Tier-1 Region (`europe-west1`):** Cloud Run Always Free tier (`2M` req, `180k` vCPU-s, `360k` GiB-s/mo) applies to Tier-1 regions including `europe-west1` (Belgium), keeping latency low for Serbia and cost at ~\$0/month alongside Google AI Pro \$10/mo developer credits.
 - **Database phasing:** Phase 1 runs `AUTH_STORE=memory` (auto-seeded dev accounts, \$0). Phase 2 switches to free-tier **Neon** or **Supabase** Postgres via `DATABASE_URL` — never Cloud SQL (~\$7–10/mo) during staging.
+- **Multi-service extensibility:** Future services (`figurines`, `picture-frames`, etc.) either run privately (`--no-allow-unauthenticated`) behind `zhmy-be` BFF routes or add a specific `/api/v1/<service>/**` rewrite above `/api/**` in `fe/firebase.json`, reusing `be/.github/workflows/deploy-cloud-run.yml` via `workflow_call`.
 - **Proxy limits:** Firebase Hosting → Cloud Run enforces **60s timeout** and **32 MB response cap** (adequate for previews and `1×1`–`2×2` `.3MF` ZIPs; oversized `custom` multi-plate exports will later use signed object-storage URLs per `system/06-devops-plan.md`).
 
 ## Files & Repos Touched *(Planned)*
