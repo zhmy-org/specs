@@ -7,7 +7,8 @@ domain: web-shop
 actor: admin
 reported_by: "@zhy1co"
 date: 2026-12-28
-promoted_to: []
+promoted_to:
+  - STORY-022
 ---
 
 # SIG-044: Deploy frontend and backend on Firebase Hosting and Google Cloud Run
@@ -38,4 +39,4 @@ Temporary quick tunnels (`trycloudflare.com` and `localhost.run`) expire after n
   - Add GitHub Actions auto-deploy (`dev` → staging, `main` → production) once project ID and secrets are configured.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Promoted to `02-explore/` (`STORY-022`) & planned in `03-govern/` (`GOV-009`: `TASK-032`, `TASK-033`)

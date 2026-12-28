@@ -1,15 +1,15 @@
 # Spec Ontology Manager — Control Plane Report
 
 > **Ontology:** `zhmy-workshop-unity-spec-ontology` · **Status:** VALID (0 errors)
-> **Graph Size:** **193** Nodes · **375** Typed Edges
+> **Graph Size:** **197** Nodes · **385** Typed Edges
 
 ## 1. Knowledge Tiers (Databricks Modeled vs. Learned)
 
 | Knowledge Tier | Node Count | Meaning |
 |---|---|---|
-| **Modeled (`certified` / `planned`)** | **136** | Governed Domains, Actors, Repos, Entities, Actions, Contracts, Journeys, Reqs, Tests, ADRs |
+| **Modeled (`certified` / `planned`)** | **137** | Governed Domains, Actors, Repos, Entities, Actions, Contracts, Journeys, Reqs, Tests, ADRs |
 | **Learned (`candidate` / `observed`)** | **47** | Real-world Signals (`SIG-*`) & Production/Workshop Evolve logs (`EVO-*`) |
-| **Active Deltas (`in-flight`)** | **10** | Active Change packages (`CHG-*`), Epics (`EPIC-*`), and Govern Tasks (`TASK-*`) |
+| **Active Deltas (`in-flight`)** | **13** | Active Change packages (`CHG-*`), Epics (`EPIC-*`), and Govern Tasks (`TASK-*`) |
 
 ## 2. Governance & Coverage Health Metrics
 
@@ -44,10 +44,10 @@
 | `Repository` | 5 |
 | `Epic` | 5 |
 | `Actor` | 4 |
+| `ADR` | 4 |
 | `Evolve` | 4 |
-| `ADR` | 3 |
-| `Story` | 3 |
-| `Task` | 2 |
+| `Story` | 4 |
+| `Task` | 4 |
 
 ## 5. Core Domain-to-Repository Semantic Map
 
