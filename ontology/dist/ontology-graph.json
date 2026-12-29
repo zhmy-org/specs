@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
   "ontology_name": "zhmy-unity-spec-ontology",
-  "generated_at": "2026-12-29T08:59:29.965Z",
+  "generated_at": "2026-12-29T14:50:21.373Z",
   "health": {
     "valid": true,
     "error_count": 0,
     "warning_count": 0,
-    "total_nodes": 197,
-    "total_edges": 385,
+    "total_nodes": 195,
+    "total_edges": 376,
     "counts_by_tier": {
       "modeled": 137,
-      "learned": 47,
-      "delta": 13
+      "learned": 48,
+      "delta": 10
     },
     "counts_by_type": {
       "Domain": 5,
@@ -24,11 +24,11 @@
       "TestCase": 33,
       "ADR": 4,
       "UserJourney": 7,
-      "Signal": 43,
+      "Signal": 44,
       "Evolve": 4,
       "Epic": 5,
-      "Story": 4,
-      "Task": 4
+      "Story": 3,
+      "Task": 2
     },
     "metrics": {
       "functional_req_coverage_pct": 71,
@@ -124,7 +124,7 @@
         "SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010)",
         "SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders",
         "SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal)",
-        "SIG-044: Deploy frontend and backend on Firebase Hosting and Google Cloud Run"
+        "SIG-046: Split zhmy.org into 3 department subdomains (radionica, studio, igraonica)"
       ],
       "Domain:order-management": [
         "SIG-013: Show user order list with status and option to pay again if declined",
@@ -149,7 +149,7 @@
       {
         "severity": "actionable",
         "category": "learned-knowledge-hotspot",
-        "message": "Domain:web-shop has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking \"Naruči\" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal) | SIG-044: Deploy frontend and backend on Firebase Hosting and Google Cloud Run)"
+        "message": "Domain:web-shop has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking \"Naruči\" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal) | SIG-046: Split zhmy.org into 3 department subdomains (radionica, studio, igraonica))"
       },
       {
         "severity": "actionable",
@@ -2154,16 +2154,16 @@
       "source": "work/signals/active/SIG-041-forgot-and-reset-password-flow.md"
     },
     {
-      "id": "Signal:SIG-044",
-      "code": "SIG-044",
+      "id": "Signal:SIG-046",
+      "code": "SIG-046",
       "type": "Signal",
       "knowledge_tier": "learned",
-      "name": "Deploy frontend and backend on Firebase Hosting and Google Cloud Run",
+      "name": "Split zhmy.org into 3 department subdomains (radionica, studio, igraonica)",
       "signal_type": "idea",
       "status": "enriched",
       "domain": "Domain:web-shop",
       "reported_by": "@zhy1co",
-      "source": "work/signals/active/SIG-044-firebase-hosting-and-cloud-run-deployment.md"
+      "source": "work/signals/active/SIG-046-zhmy-org-three-pillar-subdomain-split.md"
     },
     {
       "id": "Signal:SIG-001",
@@ -2466,6 +2466,18 @@
       "source": "work/signals/done/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
     },
     {
+      "id": "Signal:SIG-044",
+      "code": "SIG-044",
+      "type": "Signal",
+      "knowledge_tier": "learned",
+      "name": "Deploy frontend and backend on Firebase Hosting and Google Cloud Run",
+      "signal_type": "idea",
+      "status": "explored",
+      "domain": "Domain:web-shop",
+      "reported_by": "@zhy1co",
+      "source": "work/signals/done/SIG-044-firebase-hosting-and-cloud-run-deployment.md"
+    },
+    {
       "id": "Evolve:EVO-001",
       "code": "EVO-001",
       "type": "Evolve",
@@ -2578,15 +2590,6 @@
       "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-021-overture-maps-and-pmtiles-provider.md"
     },
     {
-      "id": "Story:STORY-022",
-      "code": "STORY-022",
-      "type": "Story",
-      "knowledge_tier": "delta",
-      "name": "Permanent HTTPS Staging via Firebase Hosting and Google Cloud Run",
-      "status": "ready",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
       "id": "Task:TASK-030",
       "code": "TASK-030",
       "type": "Task",
@@ -2605,26 +2608,6 @@
       "state": "planned",
       "repo": "Repo:fe",
       "source": "work/govern/active/EPIC-010-iter-1-pitches-parking-heights/TASK-031-fe-pitches-parking-and-independent-heights.md"
-    },
-    {
-      "id": "Task:TASK-032",
-      "code": "TASK-032",
-      "type": "Task",
-      "knowledge_tier": "delta",
-      "name": "Prepare be Cloud Run container, /api/v1/health, __session cookie & Cache-Control headers",
-      "state": "planned",
-      "repo": "Repo:be",
-      "source": "work/govern/active/STORY-022-firebase-hosting-and-cloud-run/TASK-032-be-cloud-run-container-and-firebase-cookie-compat.md"
-    },
-    {
-      "id": "Task:TASK-033",
-      "code": "TASK-033",
-      "type": "Task",
-      "knowledge_tier": "delta",
-      "name": "Add Firebase Hosting config and deploy workflow in fe",
-      "state": "planned",
-      "repo": "Repo:fe",
-      "source": "work/govern/active/STORY-022-firebase-hosting-and-cloud-run/TASK-033-fe-firebase-hosting-config-and-deploy.md"
     }
   ],
   "edges": [
@@ -4459,10 +4442,10 @@
       "source": "work/signals/active/SIG-041-forgot-and-reset-password-flow.md"
     },
     {
-      "from": "Signal:SIG-044",
+      "from": "Signal:SIG-046",
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:web-shop",
-      "source": "work/signals/active/SIG-044-firebase-hosting-and-cloud-run-deployment.md"
+      "source": "work/signals/active/SIG-046-zhmy-org-three-pillar-subdomain-split.md"
     },
     {
       "from": "Signal:SIG-001",
@@ -4613,6 +4596,12 @@
       "type": "OBSERVED_IN_DOMAIN",
       "to": "Domain:map-studio",
       "source": "work/signals/done/SIG-042-overture-maps-and-pmtiles-provider-upgrade.md"
+    },
+    {
+      "from": "Signal:SIG-044",
+      "type": "OBSERVED_IN_DOMAIN",
+      "to": "Domain:web-shop",
+      "source": "work/signals/done/SIG-044-firebase-hosting-and-cloud-run-deployment.md"
     },
     {
       "from": "Epic:EPIC-001",
@@ -4867,54 +4856,6 @@
       "source": "work/explore/active/EPIC-010-city-map-detail-and-provider-upgrade/STORY-021-overture-maps-and-pmtiles-provider.md"
     },
     {
-      "from": "Story:STORY-022",
-      "type": "MOTIVATED_BY_SIGNAL",
-      "to": "Signal:SIG-044",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:web-shop",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "IMPACTS_DOMAIN",
-      "to": "Domain:admin-auth",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "TARGETS_REPO",
-      "to": "Repo:be",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "TARGETS_REPO",
-      "to": "Repo:fe",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-001",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-003",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
-      "from": "Story:STORY-022",
-      "type": "IMPACTS_JOURNEY",
-      "to": "Journey:UJ-004",
-      "source": "work/explore/active/STORY-022-firebase-hosting-and-cloud-run/story.md"
-    },
-    {
       "from": "Task:TASK-030",
       "type": "EXECUTED_IN_REPO",
       "to": "Repo:be",
@@ -4925,18 +4866,6 @@
       "type": "EXECUTED_IN_REPO",
       "to": "Repo:fe",
       "source": "work/govern/active/EPIC-010-iter-1-pitches-parking-heights/TASK-031-fe-pitches-parking-and-independent-heights.md"
-    },
-    {
-      "from": "Task:TASK-032",
-      "type": "EXECUTED_IN_REPO",
-      "to": "Repo:be",
-      "source": "work/govern/active/STORY-022-firebase-hosting-and-cloud-run/TASK-032-be-cloud-run-container-and-firebase-cookie-compat.md"
-    },
-    {
-      "from": "Task:TASK-033",
-      "type": "EXECUTED_IN_REPO",
-      "to": "Repo:fe",
-      "source": "work/govern/active/STORY-022-firebase-hosting-and-cloud-run/TASK-033-fe-firebase-hosting-config-and-deploy.md"
     }
   ]
 }

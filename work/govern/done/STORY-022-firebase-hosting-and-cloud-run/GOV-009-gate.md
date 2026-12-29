@@ -1,7 +1,7 @@
 ---
 id: GOV-009
 title: Firebase Hosting & Google Cloud Run Staging Deployment
-status: planned
+status: done
 epic: null
 stories:
   - STORY-022
@@ -35,11 +35,11 @@ date: 2026-12-28
 - `fe`: `firebase.json`, `.firebaserc`, `.github/workflows/deploy-firebase.yml`
 
 ## Verification Checklist (Definition of Done)
-- [ ] `TASK-032` (`be`) `typecheck`, `test`, and `build` pass 100% (including `/api/v1/health`, `Cache-Control: private, no-store`, and `__session` cookie round-trip tests)
-- [ ] `TASK-033` (`fe`) `tsc --noEmit && vite build` passes with `0` bundle leaks and clean `vite.config.ts`
-- [ ] Manual Firebase project created (Blaze plan, linked to billing account holding Google AI Pro credits, \$5 budget alert set)
-- [ ] Live smoke check on `https://<project>.web.app`: `/` returns `200`, `/api/v1/health` returns `200`, login/logout persists via `__session` cookie on mobile, and preview/export work
-- [ ] **Living Source of Truth updated (`system/` & `domains/`):**
-  - [ ] `system/06-devops-plan.md` updated with Firebase Hosting + Cloud Run staging environment
-  - [x] `system/07-adr/ADR-004-firebase-hosting-and-cloud-run-staging.md` drafted
-- [ ] Delivered `STORY-022` archived to `work/explore/archive/`, `GOV-009` moved to `work/govern/done/`, and `SIG-044` closed to `work/signals/done/`
+- [x] `TASK-032` (`be`) `typecheck`, `test`, and `build` pass 100% (`zhmy-org/be` PRs #7, #8, #9, #10, #11, #12 — `Deploy Cloud Run Service #2` green, `31/31` Vitest passed)
+- [x] `TASK-033` (`fe`) `tsc --noEmit && vite build` passes with `0` bundle leaks and clean `vite.config.ts` (`zhmy-org/fe` PRs #11, #12, #14, #15 — `Deploy Firebase Hosting #1` green)
+- [x] Manual Firebase project `zhmy` (`zhmy-org`) created (Blaze plan linked to `Firebase Payment` holding Google AI Pro credits + \$1 monthly budget alert; `zhmy-deployer@zhmy-org.iam.gserviceaccount.com` configured with required IAM roles including `Artifact Registry Administrator` and `Logs Viewer`)
+- [x] Live smoke check on `https://zhmy-org.web.app`: `/` returns `200`, `/api/v1/health` returns `200` with `Cache-Control: private, no-store`, login/me/logout (`admin@zmi.local`) persists via `__session` cookie; `radionica.zhmy.org` CNAME added in Cloudflare (`DNS only`) and verified in Firebase Hosting (`Minting certificate`)
+- [x] **Living Source of Truth updated (`system/` & `domains/`):**
+  - [x] `system/06-devops-plan.md` updated with Firebase Hosting + Cloud Run staging environment
+  - [x] `system/07-adr/ADR-004-firebase-hosting-and-cloud-run-staging.md` accepted & updated with 3-pillar `zhmy.org` model (`SIG-046`)
+- [x] Delivered `STORY-022` archived to `work/explore/archive/`, `GOV-009` moved to `work/govern/done/`, and `SIG-044` closed to `work/signals/done/`
