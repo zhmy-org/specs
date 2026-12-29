@@ -2,7 +2,7 @@
 id: SIG-024
 title: Remove technical stats strip below map preview (dimensions, triangles, elevation)
 type: problem
-status: enriched
+status: done
 domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
@@ -23,4 +23,4 @@ From hands-on app feedback (`fe`): Remove the technical details stats strip belo
   - On latest `fe` (`3d6f978`), `fe/src/components/Preview3D.tsx` still renders `.model-stats-grid` beneath the 3D canvas displaying `Dimenzija umetka` (`frame.innerWidthMm × frame.innerHeightMm mm`), `Trouglovi (pregled)` (`stats.previewTriangles`), and `Nadmorska visina` / `Zgrade / Ulice`.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Delivered directly on `fe` (`aac1678`) — removed the technical stats strip from the buyer view (now restricted to `canAdminExport` for workshop admins).

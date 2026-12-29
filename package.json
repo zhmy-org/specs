@@ -1,6 +1,6 @@
 {
-  "name": "@zhmy-workshop/specs",
-  "version": "0.2.0",
+  "name": "@zhmy/specs",
+  "version": "0.3.0",
   "private": true,
   "description": "žmi_radionica — Living Specifications & Spec Ontology Manager Control Plane",
   "type": "module",

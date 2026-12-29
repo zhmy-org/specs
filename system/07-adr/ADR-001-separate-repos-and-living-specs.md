@@ -5,7 +5,7 @@
 - **Owners:** `@zhy1co`
 
 ## Context
-**žmi_radionica** (`zhmy_workshop`) will grow from a client-side 3D Map Studio (`fe`) into a multi-service system including a web shop, admin portal, order management backend (`be`), and remote workshop fabrication workers (`job-prep-service`, future `printer-service` / `cnc-service`).
+**žmi_radionica** (`zhmy`) will grow from a client-side 3D Map Studio (`fe`) into a multi-service system including a web shop, admin portal, order management backend (`be`), and remote workshop fabrication workers (`job-prep-service`, future `printer-service` / `cnc-service`).
 
 We want:
 1. Every deployable app/service isolated in its own Git repository so each can deploy independently.

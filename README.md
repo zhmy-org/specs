@@ -1,6 +1,6 @@
-# žmi_radionica (`zhmy_workshop`) — Specifications & Ontology Control Plane
+# žmi_radionica (`zhmy`) — Specifications & Ontology Control Plane
 
-This repository is the **single canonical specification** for the entire **`zhmy_workshop`** multi-repo system (`fe`, future `be`, `job-prep-service`, `printer-service`, `cnc-service`, and `deploy`).
+This repository is the **single canonical specification** for the entire **`zhmy`** multi-repo system (`fe`, future `be`, `job-prep-service`, `printer-service`, `cnc-service`, and `deploy`).
 
 > **Core Principle — Living Source of Truth vs. Reusable Stage Skills vs. Working Folders**
 > - **`ontology/`, `system/`, and `domains/` are the Living Source of Truth.** They always represent the **current state of the system** so the entire stack can be rebuilt from specifications alone.

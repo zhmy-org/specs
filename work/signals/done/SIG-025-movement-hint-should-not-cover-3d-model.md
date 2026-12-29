@@ -2,7 +2,7 @@
 id: SIG-025
 title: Movement hint (right click for rotation) should not cover the 3D model
 type: problem
-status: enriched
+status: done
 domain: map-studio
 actor: buyer
 reported_by: "@milicaglumicic-speedstep"
@@ -23,4 +23,4 @@ From hands-on app feedback (`fe`): The info/hint for movement (e.g., right-click
   - On latest `fe` (`3d6f978`), `fe/src/components/Preview3D.tsx` still positions `.viewport-overlay-bottom` (`t.previewHint`: *"Prevuci za rotaciju · Skrol za zum · Desni klik za pomeranje"*) directly on top of the Three.js canvas, obstructing the lower edge of the 3D model.
 
 ## 3. Next Step
-- [ ] Promoted to `02-explore/` (`STORY-NNN` or `EPIC-NNN`)
+- [x] Delivered directly on `fe` (`aac1678`) — moved the rotation/pan/zoom control hint cleanly below the 3D canvas so it no longer covers the model.

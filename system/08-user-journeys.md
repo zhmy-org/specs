@@ -1,4 +1,4 @@
-# High-Level User Journeys — žmi_radionica (`zhmy_workshop`)
+# High-Level User Journeys — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth (E2E Testing Anchor)
 > **Last Updated:** 2026-12-16

@@ -81,7 +81,7 @@ export function startOntologyServer(specsRoot, { host = '127.0.0.1', port = 4173
   });
 
   server.listen(port, host, () => {
-    console.log(`zhmy-workshop Ontology Manager UI running at http://${host}:${port}/`);
+    console.log(`zhmy Ontology Manager UI running at http://${host}:${port}/`);
     console.log(`Loaded ${cachedGraph.health.total_nodes} nodes and ${cachedGraph.health.total_edges} typed edges (valid=${cachedGraph.health.valid}).`);
   });
 

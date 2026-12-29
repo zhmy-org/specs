@@ -1,6 +1,6 @@
 # Domain Contracts — Unified Auth & RBAC (`admin-auth`)
 
-> **Status:** **Live (v1)** — Implemented in `zhmy-workshop/be`
+> **Status:** **Live (v1)** — Implemented in `zhmy-org/be`
 > **Last Updated:** 2026-12-27
 
 ## Unified Auth Endpoints (`be`)
