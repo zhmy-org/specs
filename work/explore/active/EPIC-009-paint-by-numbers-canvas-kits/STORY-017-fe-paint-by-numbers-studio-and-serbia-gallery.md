@@ -26,17 +26,27 @@ date: 2026-12-27
 # STORY-017: Frontend Paint-by-Numbers Studio, photo upload tips & Serbia curated gallery
 
 ## Value Statement
-**As a** buyer, **I want** to upload a photo (with clear photo-quality tips) or pick a curated Serbia design, choose Beginner (`A4`, 12 colors) or Advanced (`30×40 cm`, 24 colors), pick Assembled vs. Rolled, and preview the final painting before ordering, **so that** I'm confident my kit will look great.
+**As a** buyer, **I want** to pick a curated Serbia photo or drop in my own photo, choose canvas size and color complexity from simple dropdowns, drag the crop frame directly on my image, toggle with/without a wooden frame, see a visual palette of paint pots, and check out cleanly, **so that** configuring and ordering a kit feels effortless and trustworthy.
 
 ## Acceptance Criteria
-1. **Storefront Entry & Serbia Gallery:** Add **Paint-by-Numbers Canvas Kits** section showcasing curated fixed designs (**Belgrade Kalemegdan**, **Ušće**, **Natureland Map of Serbia**).
-2. **Photo Upload & Interactive Tips:**
-   - Visible bilingual (`SR`/`EN`) tips panel near upload: small (`A4`) best for **animals/flowers**, big (`30×40 cm`) best for **portraits**, main subject **60–80%** of frame, **simplest background**, ideal resolution **1500×2000 up to 3000×4000 px**.
-   - Client-side resolution feedback badge (e.g., optimal vs. low-res warning) + crop/fit framing matching `A4` (`210:297`) or `30×40` (`3:4`) aspect ratio.
-   - Required checkbox confirming the buyer holds copyright/permission for the uploaded photo.
-3. **Paired Tier & Mounting Selectors:**
-   - **Beginner (`A4` / 12 colors)** vs. **Advanced (`30×40 cm` / 24 colors)** — clearly explains why pairing protects visual quality.
-   - **Assembled (stretched on wooden frame)** vs. **Rolled (without frame, shipped in tube)**.
-4. **Live Preview:** Toggle between **Painted Result Preview** and **Numbered Canvas Line-Art Preview** + palette swatch strip showing the 12 or 24 master colors with strong light-to-dark contrast.
-5. **Security & Mobile:** No raw `.SVG` download exposed in `fe`; registered-user gate & rate limiting reused for custom uploads (`ADR-003`); responsive layout verified on `390×844` mobile with zero horizontal overflow.
-6. **Localization:** Full `SR` / `EN` copy and `RSD` / `EUR` pricing.
+1. **Studio Switcher & Serbia Gallery:** Add **Paint-by-Numbers** studio tab (`3D Mape u Ramovima` | `Slikanje po Brojevima NOVO`) integrated into the decluttered storefront layout, showcasing real-photo Serbia presets (**Beograd — Kalemegdan**, **Beograd — Ušće**, **Reljef Srbije**).
+2. **Photo Upload & Quality Tips:**
+   - Copy uses *"Ubaci svoju fotografiju"* (no *"otpremi"*).
+   - Visible bilingual (`SR`/`EN`) tips: main subject **60–80%** of frame, simplified background option for portraits, recommended resolution **1500×2000 up to 3000×4000 px**, client-side resolution feedback badge, and required copyright confirmation checkbox.
+3. **Clean Dropdowns & Final-Only Pricing:**
+   - **1. Format platna** as a `<select>` dropdown listing only the 7 size labels (`21×30`, `30×30`, `30×40`, `Diptih 2× 30×40`, `Triptih 3× 30×40`, `40×50`, `50×70`) — no descriptions, badges, or intermediate prices.
+   - **2. Složenost i broj boja** as a `<select>` dropdown (`Brzi set · 6 boja`, `Početni · 12 boja`, `Napredni · 24 boje`) — decoupled from canvas size, no intermediate prices.
+   - **Final price only** appears in the bottom summary (`Ukupna cena seta`).
+4. **Live Proportional Preview, Frame Toggle & Drag-Only Crop:**
+   - Preview scales proportionally to physical cm dimensions with horizontal/vertical `cm` rulers (and panel seam dividers for Diptych/Triptych).
+   - Synced **`Bez rama` / `Sa drvenim ramom`** toggle (both in preview toolbar and Step 3), **`Klasično (belo platno)` / `Pastelna pomoć (14%)`**, and **`Auto | Uspravno | Položeno`**.
+   - **Drag-only crop frame** (no slider) directly over a full-photo thumbnail whenever the canvas orientation/aspect crops the photo, plus **`Centriraj`** reset.
+   - **3-way Compare** tab: `Originalna slika` | `Naslikano` | `Šablon sa brojevima`.
+5. **Visual Paint Pots & Clean Customer Copy:**
+   - Replace text-heavy swatch lists and contrast text with **top-down circular paint pots** (numbered, glossy fill, `×2`/`×3` extra-pot badges; no color names, brand codes, or contrast `ΔL*` readout).
+   - Consistent kit contents copy (`{colorCount} akrilnih boja u numerisanim posudicama` + optional extra-pot note, **`2 četkice (2 veličine)`**, organizer tray, A4 reference sheet, optional wooden frame, protective shipping box; no merged-specks count).
+   - **Zero** machine/tool/paint-brand jargon (`xTool`, `Omni`, `CNC`, `UV`, `PLA`, `3D-štamp`, `Eco-Solvent`, `Latex`, `Royal Talens`, `Amsterdam`). Word `posudica`/`posudice` is allowed.
+6. **Checkout, Admin Safety & Mobile:**
+   - Real `OrderDrawer` checkout supporting both 3D Map and PBN orders: **`Kurirska dostava (Srbija)`** vs **`Lično preuzimanje (Zemun / Novi Beograd)`**, **`4.500 RSD`** free-shipping progress bar, and **`−10%`** bundle discount on `2+` items.
+   - Safe rendering of PBN items inside `AdminPortal` without crashing on missing 3D map exports.
+   - No raw `.SVG` download exposed in `fe`; responsive layout verified at `390×844` with `0px` horizontal overflow.
