@@ -22,7 +22,7 @@ date: 2026-12-28
 # TASK-032: Prepare `be` Cloud Run container, `/api/v1/health`, `__session` cookie & `Cache-Control` headers
 
 ## Implementation Plan
-Prepare `zhmy-workshop/be` to run cleanly inside Google Cloud Run behind Firebase Hosting's `/api/**` rewrite (`europe-west1`, `AUTH_STORE=memory`, `SESSION_COOKIE_NAME=__session`, `COOKIE_SECURE=true`, `TRUST_PROXY=true`).
+Prepare `zhmy-org/be` to run cleanly inside Google Cloud Run behind Firebase Hosting's `/api/**` rewrite (`europe-west1`, `AUTH_STORE=memory`, `SESSION_COOKIE_NAME=__session`, `COOKIE_SECURE=true`, `TRUST_PROXY=true`).
 
 ## Acceptance Criteria (ACs)
 - [ ] `AC-1`: Multi-stage `be/Dockerfile` (Node 22 slim, `npm ci`, `npm run prisma:generate`, `npm run build`, prune devDependencies, run as non-root `node` user, default `HOST=0.0.0.0`, `PORT=8080`) plus `be/.dockerignore` (excludes `node_modules`, `dist`, `.env*`, `.git`, `tests`).

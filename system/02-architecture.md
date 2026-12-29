@@ -1,4 +1,4 @@
-# System Architecture — žmi_radionica (`zhmy_workshop`)
+# System Architecture — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth (v1.5 Frontend & Protected Backend Live; Remote Job-Prep Planned)
 > **Last Updated:** 2026-12-27
@@ -13,7 +13,7 @@ Each deployable unit lives in its own Git repository and is composed into one sy
 |---|---|---|---|
 | `specs` | **Live** | Markdown, YAML, Mermaid, Node.js (Ontology Manager CLI, UI & MCP Server) | Living Source of Truth, Spec Ontology Control Plane (`ontology:build` / `ontology:ui` / `zhmy-ontology` MCP), and Change Governance. |
 | `fe` | **Live (v1.5)** | React 19, TypeScript 5.7, Vite 6, Three.js 0.172, Leaflet 1.9, Lucide Icons | Public Web Shop (guest showcase mode), registered-user Interactive 3D/CNC Framed Map Studio (Tier 1 preview), proxied place search, and *(Planned)* Admin Portal UI. |
-| `be` | **Live (v1)** | Node.js 22+, TypeScript, Fastify 5, PostgreSQL (Prisma), Zod 4, Vitest 5 *(private repo `zhmy-workshop/be`)* | Unified `CUSTOMER` / `OPERATOR` / `ADMIN` auth & RBAC, protected Tier 1 map preview engine, cached Nominatim search proxy, admin-only fabrication exports, and *(Planned)* Catalog, Order Management & Job Dispatch. |
+| `be` | **Live (v1)** | Node.js 22+, TypeScript, Fastify 5, PostgreSQL (Prisma), Zod 4, Vitest 5 *(private repo `zhmy-org/be`)* | Unified `CUSTOMER` / `OPERATOR` / `ADMIN` auth & RBAC, protected Tier 1 map preview engine, cached Nominatim search proxy, admin-only fabrication exports, and *(Planned)* Catalog, Order Management & Job Dispatch. |
 | `job-prep-service` | **Planned** | `TBD` (dedicated worker runtime; may run Python/C++/Node + slicer/CAM CLI tools) | Runs on a separate/workshop machine; consumes fabrication jobs from queue, generates/slices STL/PNG/SVG/G-code, uploads outputs to shared storage. |
 | `printer-service` / `cnc-service` | **Future** | `TBD` (workshop local host) | Optional machine-control adapters (e.g., Bambu/OctoPrint/Klipper/GRBL/Mach3) reporting real-time print/carve telemetry. |
 | `deploy` | **Planned** | Docker Compose / IaC / CI configs | Packs `fe`, `be`, DB, Queue, Storage, and reverse proxy into 1 runnable system. |
@@ -32,7 +32,7 @@ Deployed as a self-contained static SPA built with Vite (`npm run build` → `di
 - **Catalog & i18n (`src/data/catalog.ts`, `src/i18n/translations.ts`):**
   - Bilingual `SR` (Latinica) / `EN`, dual currency `RSD` / `EUR` (approx. `117.2 RSD/EUR`).
 
-### 2.1 Current v1 Protected Backend Architecture (`be`, private `zhmy-workshop/be`)
+### 2.1 Current v1 Protected Backend Architecture (`be`, `zhmy-org/be`)
 
 Fastify 5 + TypeScript REST API (`Node.js 22+`, Prisma/PostgreSQL + `MemoryAuthRepository` for local dev):
 

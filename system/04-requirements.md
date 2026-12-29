@@ -1,4 +1,4 @@
-# Master Requirements List — žmi_radionica (`zhmy_workshop`)
+# Master Requirements List — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth
 > **Last Updated:** 2026-12-16

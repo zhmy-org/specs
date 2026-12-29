@@ -19,7 +19,7 @@ date: 2026-12-28
 # TASK-033: Add Firebase Hosting config and deploy workflow in `fe`
 
 ## Implementation Plan
-Configure `zhmy-workshop/fe` for Firebase Hosting serving static `dist/` with same-origin `/api/**` rewrites to Cloud Run `zhmy-be` in Tier-1 `europe-west1`, plus a manual `workflow_dispatch` deploy workflow.
+Configure `zhmy-org/fe` for Firebase Hosting serving static `dist/` with same-origin `/api/**` rewrites to Cloud Run `zhmy-be` in Tier-1 `europe-west1`, plus a manual `workflow_dispatch` deploy workflow.
 
 ## Acceptance Criteria (ACs)
 - [ ] `AC-1`: `fe/firebase.json` configures `hosting.public: "dist"`, rewrites `/api/**` → Cloud Run (`serviceId: "zhmy-be"`, `region: "europe-west1"`) and SPA fallback `**` → `/index.html` (keeping specific `/api/v1/<service>/**` rewrites ordered above `/api/**` for future standalone services), sets `Cache-Control: public, max-age=31536000, immutable` on `/assets/**`, and `Cache-Control: no-cache` on `/index.html`.

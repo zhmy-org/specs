@@ -1,4 +1,4 @@
-# High-Level Design (HLD) — žmi_radionica (`zhmy_workshop`)
+# High-Level Design (HLD) — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth (v1 Baseline + Planned Platform)
 > **Last Updated:** 2026-12-16
@@ -7,7 +7,7 @@
 ---
 
 ## 1. System Purpose
-**žmi_radionica** (`zhmy_workshop`) is a Serbian craft & digital fabrication platform combining:
+**žmi_radionica** (`zhmy`) is a Serbian craft & digital fabrication platform combining:
 1. **Customer-Facing Web Shop & 3D Map Studio (`fe`)** — Buyers browse products (framed 3D/CNC maps, wooden & 3D printed toys, bespoke 3D prints, custom kids furniture), customize 3D topographic/city maps in solid wood frames, and submit orders.
 2. **Backend API & Order Management (`be`)** — *(Planned)* Handles product catalog, checkout, admin authentication, order lifecycle management, and dispatches fabrication jobs.
 3. **Remote Job Preparation Service (`job-prep-service`)** — *(Planned)* Runs on a dedicated/workshop machine to pick up paid fabrication orders asynchronously, generate/slice/prepare production files (`.STL`, 16-bit `.PNG` heightmap, layered `.SVG`, `.DXF`, G-code), and mark jobs ready for production.

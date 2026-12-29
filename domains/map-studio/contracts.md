@@ -11,7 +11,7 @@ Generated server-side via `POST /api/v1/admin/maps/export` (`OPERATOR` / `ADMIN`
 
 ```json
 {
-  "workshop": "žmi_radionica (zhmy_workshop)",
+  "workshop": "žmi_radionica (zhmy)",
   "generatedAt": "2026-12-16T12:00:00.000Z",
   "productType": "framed-3d-map",
   "mode": "terrain | city",

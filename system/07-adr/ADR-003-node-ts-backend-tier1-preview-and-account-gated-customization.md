@@ -12,7 +12,7 @@ At the same time, upcoming storefront features — interactive map customization
 ## Decision
 
 1. **Separate `be` Repository in Node.js 22 + TypeScript + Fastify + PostgreSQL (Prisma):**
-   - Stand up an independent `zhmy-workshop/be` repository using Node.js 22, TypeScript, Fastify, and PostgreSQL (via Prisma ORM).
+   - Stand up an independent `zhmy-org/be` repository using Node.js 22, TypeScript, Fastify, and PostgreSQL (via Prisma ORM).
    - Reuse the existing TypeScript map/geometry engine (`elevation`, `overpass` including multipolygon water holes, `meshBuilder`, `stlExporter`, `heightmapExporter`, `svgExporter`, `specExporter`) on the server with zero rewrite.
    - Orchestrate future **Meshy.ai** REST API calls and webhooks directly from `be` as lightweight async I/O.
    - **Delay Python** until `job-prep-service` (`ADR-002`) genuinely requires native `trimesh`, boolean repair, slicer, or CAM CLI processing.
