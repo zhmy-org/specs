@@ -1,6 +1,6 @@
 # Spec Ontology Manager — Control Plane Report
 
-> **Ontology:** `zhmy-workshop-unity-spec-ontology` · **Status:** VALID (0 errors)
+> **Ontology:** `zhmy-unity-spec-ontology` · **Status:** VALID (0 errors)
 > **Graph Size:** **197** Nodes · **385** Typed Edges
 
 ## 1. Knowledge Tiers (Databricks Modeled vs. Learned)

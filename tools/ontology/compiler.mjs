@@ -619,7 +619,7 @@ export function compileOntology(specsRoot) {
 
   return {
     schema_version: '1.0.0',
-    ontology_name: 'zhmy-workshop-unity-spec-ontology',
+    ontology_name: 'zhmy-unity-spec-ontology',
     generated_at: new Date().toISOString(),
     health,
     validation_errors: validationErrors,

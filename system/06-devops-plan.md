@@ -1,4 +1,4 @@
-# DevOps & Deployment Plan — žmi_radionica (`zhmy_workshop`)
+# DevOps & Deployment Plan — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth
 > **Last Updated:** 2026-12-16

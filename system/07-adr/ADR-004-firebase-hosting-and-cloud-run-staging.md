@@ -27,8 +27,12 @@ We need a permanent same-origin HTTPS staging URL (`https://<project>.web.app`) 
    - Link the Firebase **Blaze** project to the billing account holding **Google AI Pro** monthly developer credits (\$10/mo, valid 12 months each, claimed via Google AI Studio / Google Developer Program) to absorb minor EU egress, Artifact Registry storage, or burst compute.
    - Enforce Cloud Run `--min-instances=0`, `--max-instances=2`, `--memory=2Gi`, `--cpu=1`, `--timeout=60`, and configure a **\$5 billing budget alert**.
 
-## Multi-Service Extensibility (Adding Future Workshop Services)
-Future services — e.g., **figurines** (`SIG-010`), **picture-frame printing**, **paint-by-numbers**, or dedicated CAM workers — plug into the same `https://<project>.web.app` origin under versioned prefixes (`/api/v1/<service>/**`) without extra domains or CORS setup:
+## Multi-Service & Multi-Department Extensibility (`zhmy.org` Umbrella)
+The **`zhmy`** umbrella uses a single Firebase/GCP project (**`zhmy-org`**, display name `zhmy`, GitHub org `zhmy-org`) to host multiple independent **Firebase Hosting sites** mapped to department subdomains under **`zhmy.org`** while sharing Blaze billing, Google AI Pro developer credits, and optional core auth/orders (`zhmy-be`):
+
+- **Current department (Workshop / Maps):** `radionica.zhmy.org` / `workshop.zhmy.org` (`zhmy-org.web.app`).
+- **Future departments:** separate Hosting sites mapped to e.g. `furniture.zhmy.org` (kids furniture), `games.zhmy.org` (kids games), and `videos.zhmy.org` (kids videos), leaving apex **`zhmy.org`** reserved for the umbrella hub.
+- **API routing:** New services plug into their own site or `/api/v1/<service>/**` without extra billing accounts or CORS setup:
 
 1. **Pattern A — BFF / Private Cloud Run behind `zhmy-be` *(default for authenticated or billed services)*:**
    - Deploy each new domain/worker service to Cloud Run in `europe-west1` with `--no-allow-unauthenticated`.

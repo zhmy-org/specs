@@ -1,4 +1,4 @@
-# System Test Plan — žmi_radionica (`zhmy_workshop`)
+# System Test Plan — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth
 > **Last Updated:** 2026-12-16

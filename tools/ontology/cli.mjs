@@ -25,7 +25,7 @@ function printValidation() {
 
 function printHealth() {
   const { health } = graph;
-  console.log('=== zhmy-workshop Spec Ontology Manager (Control Plane) ===');
+  console.log('=== zhmy Spec Ontology Manager (Control Plane) ===');
   console.log(`Status:   ${health.valid ? 'VALID' : 'INVALID'} (${health.total_nodes} nodes, ${health.total_edges} edges)`);
   console.log(`Tiers:    Modeled=${health.counts_by_tier.modeled || 0} | Learned=${health.counts_by_tier.learned || 0} | Active Deltas=${health.counts_by_tier.delta || 0}`);
   console.log('Metrics:');
