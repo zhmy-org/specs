@@ -1,15 +1,15 @@
 # Spec Ontology Manager — Control Plane Report
 
 > **Ontology:** `zhmy-unity-spec-ontology` · **Status:** VALID (0 errors)
-> **Graph Size:** **197** Nodes · **385** Typed Edges
+> **Graph Size:** **195** Nodes · **376** Typed Edges
 
 ## 1. Knowledge Tiers (Databricks Modeled vs. Learned)
 
 | Knowledge Tier | Node Count | Meaning |
 |---|---|---|
 | **Modeled (`certified` / `planned`)** | **137** | Governed Domains, Actors, Repos, Entities, Actions, Contracts, Journeys, Reqs, Tests, ADRs |
-| **Learned (`candidate` / `observed`)** | **47** | Real-world Signals (`SIG-*`) & Production/Workshop Evolve logs (`EVO-*`) |
-| **Active Deltas (`in-flight`)** | **13** | Active Change packages (`CHG-*`), Epics (`EPIC-*`), and Govern Tasks (`TASK-*`) |
+| **Learned (`candidate` / `observed`)** | **48** | Real-world Signals (`SIG-*`) & Production/Workshop Evolve logs (`EVO-*`) |
+| **Active Deltas (`in-flight`)** | **10** | Active Change packages (`CHG-*`), Epics (`EPIC-*`), and Govern Tasks (`TASK-*`) |
 
 ## 2. Governance & Coverage Health Metrics
 
@@ -24,7 +24,7 @@
 ## 3. Automated Ontology Insights
 
 - **[INFO · `requirement-coverage`]** 12 of 41 functional requirements do not yet have a dedicated TC-* test case: REQ-AUTH-002, REQ-FAB-007, REQ-MAP-001, REQ-MAP-005, REQ-MAP-010, REQ-MAP-011, REQ-MAP-012, REQ-ORD-004, REQ-ORD-006, REQ-SHOP-001, REQ-SHOP-002, REQ-SHOP-006
-- **[ACTIONABLE · `learned-knowledge-hotspot`]** Domain:web-shop has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking "Naruči" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal) | SIG-044: Deploy frontend and backend on Firebase Hosting and Google Cloud Run)
+- **[ACTIONABLE · `learned-knowledge-hotspot`]** Domain:web-shop has 11 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-009: Simplify storefront UI for shoppers and gate extended customization for committed shoppers | SIG-010: Prepare 3D-printable figurines from uploaded images as a new workshop service | SIG-011: Send email confirmation link before finalizing user profile creation | SIG-012: Clicking username/name opens a new tab to change password | SIG-014: Website should be properly scaled for mobile devices | SIG-015: Replace Planina Tara hero 2D picture with side-by-side comparison per map type | SIG-021: Missing payment mock step after clicking "Naruči" | SIG-038: Add FinOps spend guardrails for paid external generation APIs (Meshy.ai / SIG-010) | SIG-039: Persist shopping cart across reloads and prevent empty-layer or duplicate orders | SIG-040: Storefront UX feedback and accessibility fixes (search, OrderDrawer, sliders, AuthModal) | SIG-046: Split zhmy.org into 3 department subdomains (radionica, studio, igraonica))
 - **[ACTIONABLE · `learned-knowledge-hotspot`]** Domain:order-management has 2 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-013: Show user order list with status and option to pay again if declined | SIG-022: Show snapshot of the 3D model in order details)
 - **[ACTIONABLE · `learned-knowledge-hotspot`]** Domain:map-studio has 4 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-016: Add address field to color a specific house/building on the map | SIG-017: Add button to manually select a building/object when address is not found | SIG-020: Separate relief height and city objects height into distinct options | SIG-029: Align plaque title and subtitle max lengths between UI input, 3D canvas, and backend)
 - **[ACTIONABLE · `learned-knowledge-hotspot`]** Domain:admin-auth has 1 unpromoted Learned Signal(s) awaiting Explore promotion (SIG-041: Add forgot-password and email reset-password flow for registered users)
@@ -34,7 +34,7 @@
 | Node Type | Count |
 |---|---|
 | `Requirement` | 49 |
-| `Signal` | 43 |
+| `Signal` | 44 |
 | `TestCase` | 33 |
 | `Entity` | 13 |
 | `Contract` | 10 |
@@ -46,8 +46,8 @@
 | `Actor` | 4 |
 | `ADR` | 4 |
 | `Evolve` | 4 |
-| `Story` | 4 |
-| `Task` | 4 |
+| `Story` | 3 |
+| `Task` | 2 |
 
 ## 5. Core Domain-to-Repository Semantic Map
 

@@ -1,7 +1,7 @@
 # ADR-004: Firebase Hosting & Google Cloud Run for Permanent Staging
 
-- **Status:** Proposed
-- **Date:** 2026-12-28
+- **Status:** Accepted
+- **Date:** 2026-12-28 *(Updated 2026-12-29)*
 - **Owners:** `@zhy1co`
 
 ## Context
@@ -30,8 +30,12 @@ We need a permanent same-origin HTTPS staging URL (`https://<project>.web.app`) 
 ## Multi-Service & Multi-Department Extensibility (`zhmy.org` Umbrella)
 The **`zhmy`** umbrella uses a single Firebase/GCP project (**`zhmy-org`**, display name `zhmy`, GitHub org `zhmy-org`) to host multiple independent **Firebase Hosting sites** mapped to department subdomains under **`zhmy.org`** while sharing Blaze billing, Google AI Pro developer credits, and optional core auth/orders (`zhmy-be`):
 
-- **Current department (Workshop / Maps):** `radionica.zhmy.org` / `workshop.zhmy.org` (`zhmy-org.web.app`).
-- **Future departments:** separate Hosting sites mapped to e.g. `furniture.zhmy.org` (kids furniture), `games.zhmy.org` (kids games), and `videos.zhmy.org` (kids videos), leaving apex **`zhmy.org`** reserved for the umbrella hub.
+- **Current staging/testing deployment:** Consolidated on **`radionica.zhmy.org`** (`zhmy-org.web.app`) until the platform matures.
+- **Target 3-pillar split (intent logged in `SIG-046`):**
+  - **`zhmy.org`** — Umbrella hub linking all 3 pillars.
+  - **`radionica.zhmy.org`** *(Workshop)* — Predefined catalog / ready-made craft pieces (wooden toys, kids furniture, predefined maps & figurines).
+  - **`studio.zhmy.org`** *(Studio)* — Interactive customizers where buyers create their own pieces (custom 3D maps, custom paint-by-numbers, custom figurines).
+  - **`igraonica.zhmy.org`** *(Playground)* — Educational web games for kids where they learn through playing.
 - **API routing:** New services plug into their own site or `/api/v1/<service>/**` without extra billing accounts or CORS setup:
 
 1. **Pattern A — BFF / Private Cloud Run behind `zhmy-be` *(default for authenticated or billed services)*:**

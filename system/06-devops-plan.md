@@ -1,7 +1,7 @@
 # DevOps & Deployment Plan — žmi_radionica (`zhmy`)
 
 > **Status:** Living Source of Truth
-> **Last Updated:** 2026-12-16
+> **Last Updated:** 2026-12-29
 
 ---
 
@@ -34,15 +34,20 @@ Because each deployable unit lives in its own repository:
 | Environment | Purpose | Deployed Services | Hosting Target |
 |---|---|---|---|
 | **Local Dev** | Developer machine | `fe` (`npm run dev`), plus `deploy/docker-compose.dev.yml` for `be`, DB, Queue, MinIO, `job-prep-service` | Local Docker / Node |
-| **Staging** *(Planned)* | Pre-release integration & test orders | `dev` branch builds of `fe`, `be`, staging DB/Queue/Storage | `TBD` |
+| **Staging** *(Live)* | Permanent HTTPS staging & mobile/desktop testing | `main` branch releases of `fe` (Firebase Hosting) and `be` (`zhmy-be` on Cloud Run, `AUTH_STORE=memory`, `__session` cookie, `Cache-Control: private, no-store`) | **Firebase Hosting** (`zhmy-org.web.app` / `radionica.zhmy.org`, Cloudflare DNS-only CNAME) + **Google Cloud Run** (`europe-west1`, `min=0`, `max=2`, `2Gi` / `1` vCPU, `60s` timeout) |
 | **Production** | Live **žmi_radionica** store & workshop | `main` branch releases of `fe`, `be`, managed DB/Queue/Storage + Workshop PC running `job-prep-service` | `TBD` (Cloud VPS / Managed PaaS + Local Workshop Machine) |
 
 ---
 
-## 4. Current Live CI/CD (`fe`)
-- **Build Command:** `npm run build` (`tsc --noEmit && vite build`)
-- **CI Checks:** `Build & Typecheck` + `Branch Flow Guard` (configured in `fe/.github/`)
-- **Hosting:** `TBD` (Static SPA output in `fe/dist/`)
+## 4. Current Live CI/CD (`fe` & `be`)
+- **Frontend (`fe`):**
+  - **Build Command:** `npm run build` (`tsc --noEmit && vite build`)
+  - **CI Checks:** `Build & Typecheck` + `Branch Flow Guard` (`fe/.github/workflows/ci.yml`)
+  - **Hosting:** **Firebase Hosting** (project `zhmy-org`, `https://zhmy-org.web.app`, custom domain `https://radionica.zhmy.org` via Cloudflare DNS-only CNAME), deployed via `workflow_dispatch` workflow `fe/.github/workflows/deploy-firebase.yml`.
+- **Backend (`be`):**
+  - **Build & Verify:** `npm run prisma:generate && npm run typecheck && npm test && npm run build` (`be/.github/workflows/ci.yml`)
+  - **Hosting:** **Google Cloud Run** (`zhmy-be` in Tier-1 **`europe-west1`**, multi-stage Node 22 `Dockerfile`, `AUTH_STORE=memory`, `SESSION_COOKIE_NAME=__session`, `COOKIE_SECURE=true`, `TRUST_PROXY=true`, `min=0`, `max=2`, `2Gi` / `1` vCPU, `60s` timeout), deployed via `be/.github/workflows/deploy-cloud-run.yml` (`workflow_dispatch` + reusable `workflow_call`).
+- **Billing & Architecture:** Linked to existing Blaze billing account `Firebase Payment` (Google AI Pro credits + \$1 monthly budget alert). See [`ADR-004`](./07-adr/ADR-004-firebase-hosting-and-cloud-run-staging.md). Future 3-pillar split (`radionica`, `studio`, `igraonica` under `zhmy.org`) is tracked in `SIG-046`.
 
 ---
 

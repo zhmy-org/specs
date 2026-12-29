@@ -2,7 +2,7 @@
 id: SIG-044
 title: Deploy frontend and backend on Firebase Hosting and Google Cloud Run
 type: idea
-status: enriched
+status: explored
 domain: web-shop
 actor: admin
 reported_by: "@zhy1co"

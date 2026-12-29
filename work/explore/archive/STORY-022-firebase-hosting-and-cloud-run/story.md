@@ -2,7 +2,7 @@
 id: STORY-022
 type: story
 title: Permanent HTTPS Staging via Firebase Hosting and Google Cloud Run
-status: ready
+status: done
 signals:
   - SIG-044
 epic: null
@@ -43,13 +43,13 @@ date: 2026-12-28
 5. **Reproducible Multi-Service Deploy Workflows:** `be/.github/workflows/deploy-cloud-run.yml` exposes both `workflow_dispatch` and reusable `workflow_call` (parameterized `service_name`, `region`, `memory`, `cpu`, `max_instances`, `timeout`, `allow_unauthenticated`) so future services (figurines, picture-frame printing, etc.) plug in via either private BFF calls behind `zhmy-be` or prefix-ordered `/api/v1/<service>/**` rewrites above `/api/**` in `fe/firebase.json`.
 
 ## Task Plan (Handed off to Govern)
-- [ ] `TASK-032` (`be`): [`TASK-032-be-cloud-run-container-and-firebase-cookie-compat.md`](../../../govern/active/STORY-022-firebase-hosting-and-cloud-run/TASK-032-be-cloud-run-container-and-firebase-cookie-compat.md)
-- [ ] `TASK-033` (`fe`): [`TASK-033-fe-firebase-hosting-config-and-deploy.md`](../../../govern/active/STORY-022-firebase-hosting-and-cloud-run/TASK-033-fe-firebase-hosting-config-and-deploy.md)
+- [x] `TASK-032` (`be`): [`TASK-032-be-cloud-run-container-and-firebase-cookie-compat.md`](../../../govern/done/STORY-022-firebase-hosting-and-cloud-run/TASK-032-be-cloud-run-container-and-firebase-cookie-compat.md)
+- [x] `TASK-033` (`fe`): [`TASK-033-fe-firebase-hosting-config-and-deploy.md`](../../../govern/done/STORY-022-firebase-hosting-and-cloud-run/TASK-033-fe-firebase-hosting-config-and-deploy.md)
 
 ## Living Docs to Update Before Done
-- [ ] `system/06-devops-plan.md`
-- [x] `system/07-adr/ADR-004-firebase-hosting-and-cloud-run-staging.md` (drafted alongside this story)
+- [x] `system/06-devops-plan.md`
+- [x] `system/07-adr/ADR-004-firebase-hosting-and-cloud-run-staging.md` (accepted & updated alongside closeout)
 
 ## Linked Governance & Outcomes
-- Govern: `GOV-009`
-- Evolve: *TBD after first live staging deployment*
+- Govern: `GOV-009` (done — `be` PRs #7–#12, `fe` PRs #11–#12, #14–#15; live on `https://zhmy-org.web.app` + `https://radionica.zhmy.org` cert minting)
+- Evolve: *Future 3-pillar split (`radionica`, `studio`, `igraonica`) tracked as intent in `SIG-046`*
